@@ -1,4 +1,4 @@
-<!doctype html><html lang="ru"><head><meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-MQeqqwLmTqYgGSImWO16btjMThTNbkqtSjtfVFUxFUw='; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Шаблон промпта для гиперреалистичных аватаров</title><style>
+<!doctype html><html lang="ru"><head><meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-pSZV5SszIrrpUVcCOCf5r/pob0bJAPy934a1+s5EbEE=' 'sha256-MQeqqwLmTqYgGSImWO16btjMThTNbkqtSjtfVFUxFUw='; connect-src 'self' https://az-funnels.zeninandrey.workers.dev; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Шаблон промпта для гиперреалистичных аватаров</title><style>
 :root{--fon:#29231E;--temn:#1d1915;--pl:#3a3027;--tx:#F4EDE4;--tih:#d9cbb8;--am:#F2A93B;--na:#241c14}
 *{box-sizing:border-box}
 body{margin:0;background:var(--fon);color:var(--tx);font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
@@ -67,4 +67,4 @@ function ok(){b.textContent='Скопировано';setTimeout(function(){b.tex
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb)}else{fb()}
 function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}
 }});
-</script></body></html>
+</script><script>addEventListener('load',()=>{const k=new URLSearchParams(location.search).get('az');if(k&&/^[a-f0-9]{32}$/.test(k)){history.replaceState(null,'',location.pathname+location.hash);fetch('https://az-funnels.zeninandrey.workers.dev/open/'+k,{method:'POST',mode:'no-cors',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true}).catch(()=>{})}})</script></body></html>

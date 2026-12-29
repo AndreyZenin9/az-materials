@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru"><head><meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-eE42i59GdQdJxp0Iayh+Nk2x7TtTQvSCmWoCaM1pxu8='; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer">
+<html lang="ru"><head><meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-pSZV5SszIrrpUVcCOCf5r/pob0bJAPy934a1+s5EbEE=' 'sha256-eE42i59GdQdJxp0Iayh+Nk2x7TtTQvSCmWoCaM1pxu8='; connect-src 'self' https://az-funnels.zeninandrey.workers.dev; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GPT-6.3 Astra против Claude — все таблицы и сравнения из видео</title>
 <meta name="description" content="Подарок к видео Андрея Зенина: цена одной задачи, программирование, где Astra первая и где нет, постоянный режим, как включить.">
@@ -71,4 +71,4 @@ const ok=document.getElementById('ok');
 document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const t=document.getElementById(b.dataset.for).textContent;
  try{await navigator.clipboard.writeText(t)}catch(x){const a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}
  ok.classList.add('on');setTimeout(()=>ok.classList.remove('on'),1800)});
-</script></body></html>
+</script><script>addEventListener('load',()=>{const k=new URLSearchParams(location.search).get('az');if(k&&/^[a-f0-9]{32}$/.test(k)){history.replaceState(null,'',location.pathname+location.hash);fetch('https://az-funnels.zeninandrey.workers.dev/open/'+k,{method:'POST',mode:'no-cors',credentials:'omit',referrerPolicy:'no-referrer',keepalive:true}).catch(()=>{})}})</script></body></html>
