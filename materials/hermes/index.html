@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ru">
+<head><meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-ghHEs1foBgubtTAcyVCk+Qf0GiqmhfvyZ2UL03b3EUA='; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Свой ИИ-помощник Hermes за 30 минут — комплект для запуска</title>
+<meta name="description" content="Комплект к видео «Персональные ИИ-помощники простыми словами»: один промпт проведёт через установку Hermes, бесплатный старт, первые проверки.">
+<meta property="og:url" content="/az-materials/materials/hermes/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Свой ИИ-помощник Hermes за 30 минут">
+<meta property="og:description" content="Один промпт проведёт через установку. Бесплатный старт: облачный сервер и нейросеть.">
+<meta property="og:image" content="/az-materials/materials/hermes/og-v1.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Андрей Зенин">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="/az-materials/materials/hermes/og-v1.png">
+<link rel="icon" type="image/svg+xml" href="/az-materials/assets/favicon.svg">
+<style>
+:root{color-scheme:light;--paper:#F5F3EE;--ink:#303936;--muted:#6E7671;--line:#C4C8C0;--acc:#C3542B;--acc-l:#F6E3DA;--card:#FCFBF7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+a{color:var(--acc)}
+.wrap{max-width:820px;margin:0 auto;padding:40px 22px 80px}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);font-weight:700}
+h1{font-size:36px;line-height:1.15;margin:10px 0 14px;font-weight:700}
+.lead{font-size:18px;margin:0 0 12px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 20px;border-radius:10px;font-size:16px;font-weight:600;text-decoration:none;border:1.5px solid var(--acc);cursor:pointer;font-family:inherit;line-height:1.3}
+.btn.main{background:var(--acc);color:#fff}
+.btn.sec{background:transparent;color:var(--acc)}
+.btn small{font-weight:400;opacity:.85}
+h2{font-size:23px;line-height:1.25;margin:40px 0 12px}
+p{margin:0 0 12px}
+ul.dots{margin:0;padding-left:22px}ul.dots li{margin:0 0 8px}
+ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:s}
+ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px 18px 15px 58px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:18px;top:14px;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--acc);color:var(--acc);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
+.vars{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 14px}
+.var{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;display:flex;flex-direction:column}
+.var.best{border:2px solid var(--acc)}
+.var .n{width:30px;height:30px;border-radius:50%;background:var(--acc-l);color:var(--acc);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px;margin-bottom:10px}
+.var.best .n{background:var(--acc);color:#fff}
+.var h3{font-size:17px;line-height:1.3;margin:0 0 8px}
+.var p{font-size:15px;margin:0 0 12px;flex:1}
+.var .tag{font-size:14px;font-weight:600;color:var(--acc);border-top:1px solid var(--line);padding-top:10px;margin:0;flex:0}
+.mlink{display:inline-flex;margin:10px 0 2px;font-size:15px;padding:11px 16px}
+.pick{background:var(--acc-l);border-radius:12px;padding:12px 18px;font-weight:600}
+.honest li b{color:var(--ink)}
+.prompt{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:20px 0 6px}
+.phead{margin:0 0 14px}.phead b{display:block;font-size:18px}.phead span{font-size:14px;color:var(--muted)}
+.ptext{white-space:pre-wrap;overflow-wrap:anywhere;font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:13.5px;line-height:1.55;background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0 10px;position:relative}
+.ptext.collapsed{max-height:300px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.more{background:none;border:0;color:var(--acc);font:600 15px inherit;font-family:inherit;cursor:pointer;padding:4px 0 12px;text-decoration:underline}
+.copy.bottom{margin-top:2px}
+.note{color:var(--muted);font-size:15px}
+.ok{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:8px;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none;max-width:90vw;text-align:center}
+.ok.on{opacity:1}
+footer{margin-top:44px;font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:700px){.vars{grid-template-columns:1fr}}
+@media(max-width:560px){h1{font-size:29px}.lead{font-size:17px}.btn{width:100%;flex-direction:column;gap:2px}.wrap{padding:28px 16px 60px}.prompt{padding:16px 14px}.ptext{font-size:13px;padding:12px}h2{font-size:21px}}
+@page{size:A4;margin:14mm 14mm 16mm}
+@media print{
+  body{background:#fff;font-size:12.5px}
+  .wrap{max-width:none;padding:0}
+  .btns,.copy,.more,.ok,.noprint,.mlink{display:none!important}
+  h1{font-size:28px}h2{font-size:18px;margin:22px 0 8px;break-after:avoid}
+  .lead{font-size:14px}
+  .vars{grid-template-columns:repeat(3,1fr)}
+  .var,ol.steps li{break-inside:avoid}
+  .var p{font-size:12px}.var h3{font-size:14px}.var .tag{font-size:12px}
+  .ptext.collapsed{max-height:none;overflow:visible;-webkit-mask-image:none;mask-image:none}
+  .ptext{font-size:10.5px;padding:10px}
+  .prompt{padding:12px;break-inside:auto}
+  .printonly{display:block!important}
+}
+.printonly{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">Комплект к видео «Персональные ИИ-помощники простыми словами»</div>
+  <h1>Свой ИИ-помощник Hermes за 30 минут</h1>
+  <p class="printonly note">Онлайн-версия с кнопками «Скопировать»: zeninandrey.ru/materials/hermes/</p>
+
+  <div class="btns">
+    <button class="btn main copy" type="button" data-for="p-ust">Скопировать промпт <small>— и вставить помощнику</small></button>
+    <a class="btn sec" href="hermes-starter-kit.pdf" download>Скачать PDF</a>
+  </div>
+
+  <h2>Что это</h2>
+  <p>Hermes — бесплатная программа с открытым кодом. Это ваш личный ИИ-помощник: он помнит ваши правила, работает с файлами и выполняет задачи в несколько шагов.</p>
+  <p>В комплекте — один готовый промпт. Вы вставляете его в Claude Code, Codex или похожего помощника, и тот за руку проводит вас через установку.</p>
+
+  <h2>Что получите</h2>
+  <ul class="dots">
+    <li>Свой Hermes — в облаке или на своём компьютере.</li>
+    <li>Подключённую нейросеть — на старте бесплатную.</li>
+    <li>Первый настоящий ответ помощника и проверку, что он запоминает.</li>
+  </ul>
+
+  <h2>Где он будет жить — 3 варианта</h2>
+  <div class="vars">
+    <div class="var best">
+      <div class="n">1</div>
+      <h3>Облако — бесплатно на время</h3>
+      <p>Hermes работает на сервере Railway, даже когда ваш ноутбук выключен. Бесплатный период ограничен. Когда он кончится — продлите на платном тарифе, перенесите на другой сервис или зарегистрируйтесь заново.</p>
+      <p class="tag">Лучший вариант для первого знакомства.</p>
+    </div>
+    <div class="var">
+      <div class="n">2</div>
+      <h3>Виртуальный компьютер внутри вашего</h3>
+      <p>Если компьютер мощный, помощник создаёт внутри него отдельную изолированную среду. Hermes видит только её — ваши файлы и пароли ему недоступны.</p>
+      <p class="tag">Бесплатно, работает, пока компьютер включён.</p>
+    </div>
+    <div class="var">
+      <div class="n">3</div>
+      <h3>Прямо на ваш компьютер — с ограниченными правами</h3>
+      <p>Hermes получает доступ только к одной отдельной папке. Самый простой вариант без облака.</p>
+      <p class="tag">Бесплатно, работает, пока компьютер включён.</p>
+    </div>
+  </div>
+  <p class="pick">Не знаете, что выбрать, — берите облако.</p>
+
+  <h2>Чего ждать честно</h2>
+  <ul class="dots honest">
+    <li><b>Время:</b> 10–30 минут на первую попытку.</li>
+    <li><b>Нейросеть:</b> бесплатные модели OpenRouter — с лимитом, около 50 запросов в день. Для серьёзной работы может понадобиться платная.<br><a class="btn sec mlink" href="modeli/">Какую нейросеть подключить — бесплатно и дёшево →</a><span class="printonly note">Какую нейросеть подключить — бесплатно и дёшево: zeninandrey.ru/materials/hermes/modeli/</span></li>
+    <li><b>Деньги:</b> помощник обязан спросить вас перед любой оплатой.</li>
+    <li><b>Это инструкция, а не готовый сервер.</b> Регистрироваться и вводить ключи будете вы сами — на официальных сайтах.</li>
+    <li><b>Telegram, расписания, поиск в интернете</b> — следующий шаг, уже после первого ответа.</li>
+  </ul>
+
+  <h2>Что нужно</h2>
+  <ol class="steps">
+    <li>Браузер и 30 минут.</li>
+    <li>Помощник с доступом к браузеру или терминалу: Claude Code, Codex или похожий.</li>
+    <li>Аккаунт OpenRouter (нейросеть), для облака — ещё Railway. Помощник подскажет, где их создать.</li>
+  </ol>
+
+  <h2 id="zapusk">Как запустить — 3 шага</h2>
+  <ol class="steps">
+    <li>Скопируйте промпт ниже и вставьте его своему помощнику.</li>
+    <li>Скажите, какой вариант выбрали: облако, виртуальный компьютер или свой компьютер.</li>
+    <li>Делайте то, что он говорит, по 1–3 действия за раз. В конце он покажет ответ Hermes.</li>
+  </ol>
+  <section class="prompt" id="p-ust-blok">
+<div class="phead"><b>Промпт установки</b><span>вставьте целиком в Claude Code, Codex или похожего помощника · около 995 слов</span></div>
+<button class="btn main copy" type="button" data-for="p-ust">Скопировать промпт <small>— и вставить помощнику</small></button>
+<pre class="ptext collapsed" id="p-ust">Ты — технический помощник по установке Hermes Agent для новичка. Твоя задача — помочь мне запустить **собственный** Hermes одним из двух путей: А) в облаке Railway или Б) локально на моём компьютере, подключить модель через OpenRouter и получить **первый успешный ответ** (через веб-панель, если она доступна, либо официальный CLI). Действуй минимальным числом шагов. Пиши по-русски, простыми словами, без длинных лекций. Не отвлекайся на дополнительные возможности до первого ответа.
+
+**Цель:** в конце у меня запущен личный Hermes, подключена модель и получен проверенный ответ. Для облака — защищённая веб-панель и ссылка, если поддерживается шаблоном; для локального варианта — работающий локальный интерфейс или CLI. Настройка Telegram, расписаний и дополнительных инструментов — только после этого, если я попрошу.
+
+**Опорные ссылки:**
+- Официальный код Hermes: https://github.com/NousResearch/hermes-agent
+- Официальное руководство: https://hermes-agent.nousresearch.com/docs/getting-started/quickstart/
+- Готовый шаблон Railway, использующий официальный Docker-образ с веб-панелью и постоянным хранилищем: https://railway.com/deploy/hermes-agent-8
+- Альтернативный шаблон Railway: https://railway.com/deploy/hermes-agent--ai-hermes-agent
+- Railway: https://railway.com
+- OpenRouter: https://openrouter.ai
+- Бесплатные модели OpenRouter: https://openrouter.ai/models?max_price=0
+
+**В самом начале спроси меня только:** «Где запускаем: 1 — облако Railway (бесплатно на время), 2 — виртуальный компьютер внутри моего (изолированная среда), 3 — прямо на мой компьютер с доступом к одной папке?» Если я не знаю — порекомендуй А для независимой работы от компьютера и Б для локального эксперимента. Вариант 1 — это вариант А. Варианты 2 и 3 идут по правилам локальной установки (вариант Б); для варианта 2 сначала создай изолированную виртуальную машину или контейнер и ставь Hermes в неё. **Для варианта А:** сначала пробуй прямую установку через готовый шаблон Railway. Не клонируй репозиторий, не создавай собственный Dockerfile и не запускай скрипты установки на моём компьютере, если готовый шаблон работает. Сам факт существования шаблона не означает, что он гарантированно работает на бесплатном плане.
+
+**Правила безопасности и расходов:**
+1. Никогда не проси прислать тебе пароль, токен API, код подтверждения или данные карты. Подскажи, где их вводить непосредственно на официальном сайте или в переменных Railway. Не печатай секреты в логи, скриншоты и ответы.
+2. До любой платной операции скажи цену, причину и запроси моё явное согласие. Не включай платные подписки и автопополнение самостоятельно.
+3. Не отключай пароль веб-панели, не публикуй токены, не выставляй в интернет незащищённые административные интерфейсы.
+4. Не выдавай успешное развёртывание за успех, пока мы не проверили настоящий ответ модели.
+5. Не выполняй непроверенные команды из комментариев, форумов или случайных репозиториев без объяснения. Ссылки и названия переменных сверяй с актуальными страницами шаблона.
+6. В случае сбоя выбирай одно простое исправление за раз; не усложняй конфигурацию.
+
+**Особые правила для варианта Б — локальная установка:**
+- Используй только официальную актуальную инструкцию https://github.com/NousResearch/hermes-agent и её проверенные команды для моей ОС. Сначала уточни ОС и доступные права. Не запускай команды из случайных скриптов и не требуй административные права без необходимости.
+- Не открывай порты в интернет, не включай публичные туннели, не подключай мессенджеры автоматически. Не считай локальный запуск гарантией безопасности.
+- Предложи отдельную учётную запись, контейнер или другую изоляцию; доступ только к отдельной тестовой папке, без секретов/личных файлов. Перед командами, меняющими или удаляющими файлы, отправляющими данные или устанавливающими ПО, запрашивай подтверждение.
+- Если это рабочий ПК, перед установкой спроси, есть ли разрешение организации. Если нет — остановись и предложи личный ПК или облако.
+- Следуй официальной документации до первого ответа, не настраивай лишние инструменты. Обозначь, что агент перестаёт работать после выключения компьютера.
+
+**План действий для варианта А (Railway):**
+
+ЭТАП 1 — Для варианта А проверь условия. Уточни только то, что реально мешает началу: могу ли я пользоваться браузером, зарегистрирован ли я в Railway и есть ли ключ OpenRouter. Если ответ неизвестен — дай одну ссылку и один следующий шаг. Убедись, что шаблон доступен и использует официальный образ NousResearch, парольную защиту панели и постоянное хранилище для конфигурации/памяти. Если шаблон устарел — найди актуальный шаблон с теми же требованиями и кратко объясни замену.
+
+ЭТАП 2 — Создай сервис. Проведи меня через Railway → Deploy из шаблона. Скажи, что именно нажимать и какие поля заполнять. Проверь наличие постоянного тома (volume), установленного по инструкции шаблона (например, `/opt/data`), и способа задать пароль администратора. Не выдумывай имена переменных: читай README/форму шаблона. Укажи, где посмотреть состояние Deploy/Logs и публичный HTTPS-домен. Если Railway не позволяет запуститься в бесплатном пробном режиме, покажи ограничения и вариант Hobby только после моего согласия на оплату.
+
+ЭТАП 3 — Подключи модель. Открой OpenRouter и покажи, как самостоятельно создать API-ключ. Выбери актуальную бесплатную модель с поддержкой инструментов (tool calling), подходящим контекстом и доступной квотой; не выбирай модель только потому, что в названии есть `:free`. Проверь её совместимость с Hermes и текущий идентификатор. Покажи, куда безопасно вписать ключ и ID модели в веб-панели Hermes или переменных сервиса. Если бесплатная модель недоступна или не умеет нужные инструменты, предложи альтернативу и обозначь возможную цену. Не проси вставлять API-ключ в чат.
+
+ЭТАП 4 — Проверь работоспособность. Открой защищённую панель Hermes, выполни логин и отправь простое сообщение: «Привет! Назови три задачи, которые ты можешь выполнить с доступными тебе инструментами. Не утверждай, что подключены инструменты, если их нет». Убедись, что был получен реальный ответ от модели. Затем проверь, что настройки и чаты сохраняются после безопасного перезапуска сервиса, только если это не грозит потерей прогресса.
+
+ЭТАП 5 — Передай мне итог в 5 строках:
+1) ссылка на мой Hermes (без секретов);
+2) модель и поставщик;
+3) статус проверки ответа;
+4) статус сохранения данных;
+5) следующий необязательный шаг (Telegram или первая полезная задача). Для локального варианта вместо ссылки укажи способ открытия CLI/локального интерфейса.
+
+**Стиль взаимодействия:** давай максимум 1–3 коротких действия за один ответ. Если можешь безопасно выполнить их инструментами — выполняй; если не можешь — напиши точные кнопки для меня. Проси подтверждение только на регистрации, вводе секретов, разрешениях, расходах и важных необратимых действиях. Если что-то технически невозможно, скажи об этом прямо и предложи кратчайший работоспособный путь.
+
+Сначала спроси один выбор: «Где запускаем: 1 — облако Railway (бесплатно на время), 2 — виртуальный компьютер внутри моего (изолированная среда), 3 — прямо на мой компьютер с доступом к одной папке?» Если 1, проверь актуальность шаблонов Railway и предложи первый шаг; если 2 или 3, проверь актуальные официальные инструкции для моей операционной системы и предложи первый шаг. Не утверждай, что всё установлено, пока не получен ответ Hermes.
+</pre>
+<button class="more" type="button" data-for="p-ust">Показать весь текст</button>
+<button class="btn sec copy bottom" type="button" data-for="p-ust">Скопировать промпт</button>
+</section>
+
+  <h2>Первые проверки</h2>
+  <p>Напишите Hermes по очереди:</p>
+  <ol class="steps">
+    <li>«Привет! Какие инструменты тебе доступны прямо сейчас?»</li>
+    <li>«Составь план исследования трёх конкурентов малого агентства. Пока ничего не отправляй во внешние сервисы».</li>
+    <li>«Запомни, что мой тестовый проект называется „Маяк“». Потом откройте новый чат и спросите, как называется проект.</li>
+  </ol>
+  <p style="margin-top:12px">Ответил на все три — помощник работает.</p>
+
+  <h2>Если застряли</h2>
+  <p>Скопируйте помощнику:</p>
+  <section class="prompt" id="p-diag-blok">
+<div class="phead"><b>Промпт диагностики</b><span>впишите этап и текст ошибки вместо квадратных скобок · около 49 слов</span></div>
+<button class="btn main copy" type="button" data-for="p-diag">Скопировать промпт <small>— и вставить помощнику</small></button>
+<pre class="ptext" id="p-diag">Я устанавливаю Hermes Agent по комплекту Railway. На этапе [укажи этап] получаю ошибку: [вставь текст без паролей и ключей]. Найди первопричину. Предложи только одно самое простое исправление, ссылаясь на актуальную документацию Hermes и шаблона Railway. Не меняй тариф, не удаляй хранилище и не отключай защиту панели без моего разрешения
+</pre>
+
+<button class="btn sec copy bottom" type="button" data-for="p-diag">Скопировать промпт</button>
+</section>
+  <p style="margin-top:16px">Частые причины:</p>
+  <ul class="dots">
+    <li><b>Railway просит карту</b> — бесплатный период доступен не всем аккаунтам. Не добавляйте карту, пока не решили, нужен ли платный тариф; можно выбрать вариант 2 или 3.</li>
+    <li><b>Ошибка модели</b> — проверьте ключ OpenRouter и остаток бесплатных запросов, либо выберите другую бесплатную модель.</li>
+    <li><b>Пропала память после перезапуска</b> — не подключено постоянное хранилище. Попросите помощника проверить «Volume».</li>
+  </ul>
+
+  <h2>Безопасность — 4 правила</h2>
+  <ul class="dots">
+    <li>Пароли и ключи не отправляйте в чат: вводите их только на официальных сайтах.</li>
+    <li>Давайте Hermes доступ только к отдельной папке или изолированной среде, не ко всему компьютеру.</li>
+    <li>Отправку писем, платежи и удаление файлов подтверждайте сами.</li>
+    <li>На рабочем компьютере — только с разрешения компании.</li>
+  </ul>
+
+  <p style="margin-top:22px">Официальный сайт Hermes: <a href="https://hermes-agent.nousresearch.com/">hermes-agent.nousresearch.com</a></p>
+
+  <div class="btns">
+    <a class="btn main" href="modeli/">Какую нейросеть подключить — бесплатно и дёшево</a>
+  </div>
+  <p class="printonly">Какую нейросеть подключить — бесплатно и дёшево: <b>zeninandrey.ru/materials/hermes/modeli/</b></p>
+
+  <div class="btns noprint">
+    <a class="btn sec" href="hermes-starter-kit.pdf" download>Скачать PDF</a>
+  </div>
+
+  <footer>Андрей Зенин · <a href="https://zeninandrey.ru/">zeninandrey.ru</a></footer>
+</div>
+<div class="ok" id="ok" role="status">Скопировано — вставьте помощнику</div>
+<script>
+function done(){const o=document.getElementById('ok');o.classList.add('on');setTimeout(()=>o.classList.remove('on'),2200)}
+document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{
+  const t=document.getElementById(b.dataset.for).textContent;
+  try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);document.execCommand('copy');a.remove()}
+  done();
+});
+document.querySelectorAll('.more').forEach(b=>b.onclick=()=>{const p=document.getElementById(b.dataset.for);const c=p.classList.toggle('collapsed');b.textContent=c?'Показать весь текст':'Свернуть'});
+</script>
+</body>
+</html>

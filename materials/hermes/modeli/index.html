@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="ru">
+<head><meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'unsafe-inline'; script-src 'none'; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Какую нейросеть подключить к Hermes: бесплатно и дёшево</title>
+<meta name="description" content="Бесплатные и дешёвые нейросети для ИИ-помощника Hermes: OpenRouter, DeepSeek, китайские модели, подписка ChatGPT, локальные модели. Цены проверены 22.10.2026.">
+<meta property="og:url" content="/az-materials/materials/hermes/modeli/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Какую нейросеть подключить к Hermes">
+<meta property="og:description" content="Бесплатно, за доллар в месяц или на подписке ChatGPT. Цены и лимиты на 22.10.2026.">
+<meta property="og:image" content="/az-materials/materials/hermes/modeli/og-modeli-v1.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Андрей Зенин">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="/az-materials/materials/hermes/modeli/og-modeli-v1.png">
+<link rel="icon" type="image/svg+xml" href="/az-materials/assets/favicon.svg">
+<style>
+:root{color-scheme:light;--paper:#F5F3EE;--ink:#303936;--muted:#6E7671;--line:#C4C8C0;--acc:#C3542B;--acc-l:#F6E3DA;--card:#FCFBF7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+a{color:var(--acc);overflow-wrap:anywhere}
+.wrap{max-width:900px;margin:0 auto;padding:40px 22px 80px}
+.kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);font-weight:700}
+.kicker a{color:inherit}
+h1{font-size:36px;line-height:1.15;margin:10px 0 14px;font-weight:700}
+.lead{font-size:17px;margin:0 0 6px}.lead.small{font-size:15px;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 18px;border-radius:10px;font-size:16px;font-weight:600;text-decoration:none;border:1.5px solid var(--acc);cursor:pointer;font-family:inherit;line-height:1.3}
+.btn.main{background:var(--acc);color:#fff}.btn.sec{background:transparent;color:var(--acc)}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+nav.toc a{font-size:14px;text-decoration:none;border:1px solid var(--line);background:var(--card);border-radius:20px;padding:6px 12px;color:var(--ink)}
+h2{font-size:24px;line-height:1.25;margin:44px 0 12px;scroll-margin-top:12px}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 14px;padding-left:22px}li{margin:0 0 6px}
+code{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:.88em;background:#fff;border:1px solid var(--line);border-radius:5px;padding:1px 5px;overflow-wrap:anywhere}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:6px 0 16px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+table{border-collapse:collapse;font-size:14px;line-height:1.4;min-width:100%}
+th,td{text-align:left;vertical-align:top;padding:9px 11px;border-bottom:1px solid #E1E3DD}
+th{background:var(--acc-l);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td:first-child,th:first-child{font-weight:600;position:sticky;left:0;background:var(--card);box-shadow:1px 0 0 var(--line)}
+th:first-child{background:var(--acc-l)}
+.swipe{display:none;font-size:13px;color:var(--muted);margin:4px 0 0}
+.scheme{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:6px 0 16px;overflow-x:auto}
+.scheme svg{display:block;margin:0 auto;max-width:100%;height:auto}
+footer{margin-top:44px;font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+.printonly{display:none}
+@media(max-width:700px){table{min-width:640px}td,th{min-width:160px}td:first-child,th:first-child{min-width:112px;max-width:130px}.swipe{display:block}}
+@media(max-width:560px){h1{font-size:28px}.wrap{padding:28px 16px 60px}h2{font-size:21px}.btn{width:100%}.scheme svg{min-width:560px;max-width:none}}
+@page{size:A4;margin:13mm 12mm 15mm}
+@media print{
+  body{background:#fff;font-size:11.5px}
+  .wrap{max-width:none;padding:0}
+  .btns,nav.toc,.swipe{display:none!important}
+  .printonly{display:block!important}
+  h1{font-size:26px}h2{font-size:17px;margin:20px 0 8px;break-after:avoid}
+  .tscroll{overflow:visible;border-radius:6px}
+  table{font-size:8.6px;min-width:0;width:100%}th{white-space:normal}th,td{padding:4px 5px}
+  td:first-child,th:first-child{position:static;box-shadow:none;min-width:84px}
+  tr{break-inside:avoid}
+  .scheme{break-inside:avoid}.scheme svg{max-width:80%}
+  a{text-decoration:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker"><a href="../">Комплект «Свой ИИ-помощник Hermes за 30 минут»</a> · часть 2</div>
+  <h1>Какую нейросеть подключить к Hermes: бесплатно и дёшево</h1>
+  <p class="lead">Вторая часть комплекта «Свой ИИ-помощник Hermes за 30 минут».</p><p class="lead small">Цены и лимиты проверены 22.10.2026 по официальным страницам. Они часто меняются — перед оплатой сверяйтесь по ссылкам.</p>
+  <p class="printonly">Онлайн-версия с кликабельными ссылками: zeninandrey.ru/materials/hermes/modeli/</p>
+  <div class="btns">
+    <a class="btn main" href="hermes-modeli.pdf" download>Скачать PDF</a>
+    <a class="btn sec" href="../">← К комплекту Hermes</a>
+  </div>
+  <nav class="toc"><a href="#r0">Зачем Hermes нейросеть</a><a href="#r1">С чего начать — 3 рецепта</a><a href="#r2">Бесплатные провайдеры</a><a href="#r3">Китайские модели</a><a href="#r4">Дешёвые API — сколько стоит месяц</a><a href="#r5">Hermes на подписке ChatGPT или Claude</a><a href="#r6">NineRouter — это 9Router</a><a href="#r7">Локальные модели — нейросеть на своём компьютере</a><a href="#r8">Как выбрать за 30 секунд</a><a href="#r9">Важно</a></nav>
+<h2 id="r0">Зачем Hermes нейросеть</h2>
+<p>Hermes — это «руки» помощника: память, файлы, инструменты. Думает за него нейросеть, то есть модель: DeepSeek, GPT, Claude, Gemini и другие.<br />
+Провайдер — компания, которая даёт доступ к модели через интернет. Вы получаете у неё ключ, вставляете в Hermes и платите за объём текста или не платите вовсе.<br />
+Объём текста меряют в токенах. Один токен — примерно 3–4 буквы. Цены ниже указаны в долларах за 1 млн токенов.<br />
+Важно для помощника: модель должна уметь вызывать инструменты. Без этого она только болтает, а читать файлы и искать в интернете не может. В таблицах этот столбец так и назван — «инструменты».</p>
+<h2 id="r1">С чего начать — 3 рецепта</h2>
+<p><strong>1. Бесплатно — OpenRouter.</strong><br />
+Зарегистрируйтесь на <a href="https://openrouter.ai" target="_blank" rel="noopener">openrouter.ai</a>, создайте ключ, в Hermes выполните <code>hermes model</code> → OpenRouter.<br />
+Выберите модель, в названии которой есть <code>:free</code> и которая умеет вызывать инструменты. Например, <code>nvidia/nemotron-3-super-120b-a12b:free</code>.<br />
+Лимит — 50 запросов в день и 20 в минуту. Карта не нужна.<br />
+Запасной бесплатный вариант — GLM-4.7-Flash на <a href="https://z.ai" target="_blank" rel="noopener">z.ai</a>: модель бесплатная целиком, но лимиты официально не опубликованы.</p>
+<p><strong>2. Дёшево — DeepSeek, от 50 центов до 1 доллара в месяц.</strong><br />
+Ключ на <a href="https://platform.deepseek.com" target="_blank" rel="noopener">platform.deepseek.com</a>. В Hermes: строка <code>DEEPSEEK_API_KEY=...</code> в файле <code>~/.hermes/.env</code>, провайдер <code>deepseek</code>. Модель — <code>deepseek-flash</code>.<br />
+Расчёт для обычного использования (2 млн токенов на вход и 0,3 млн на выход в месяц):</p>
+<ul>
+<li>дневная цена: 2 × $0,30 + 0,3 × $1,20 = $0,96;</li>
+<li>в часы вне пика: вдвое дешевле, $0,48.</li>
+</ul>
+<p>Пик — будни с 04:00 до 07:00 и с 09:00 до 13:00 по Москве.<br />
+Похожие по цене варианты: Qwen3.8-Flash, GLM-5.3-Flash, MiniMax-M3.1-Flash — около $0,45 в месяц.<br />
+Ещё один путь: пополнить OpenRouter на $10. Тогда бесплатный лимит вырастет до 1000 запросов в день, а остаток денег уйдёт на платные модели. OpenRouter принимает оплату криптовалютой USDC.</p>
+<p><strong>3. На своей подписке — ChatGPT Plus или Pro.</strong><br />
+В Hermes: <code>hermes model</code> → ChatGPT or Codex Subscription, затем вход своим аккаунтом в браузере. Ключ не нужен.<br />
+OpenAI официально называет Hermes среди приложений, которым разрешено тратить лимиты подписки. Лимиты общие с Codex — программой OpenAI для работы с кодом.<br />
+С Claude так просто не выйдет — подробности ниже, в блоке про подписки.</p>
+<h2 id="r2">Бесплатные провайдеры</h2>
+<p class="swipe">Таблица листается вбок →</p><div class="tscroll"><table>
+<thead>
+<tr>
+<th>Провайдер</th>
+<th>Что бесплатно</th>
+<th>Лимит</th>
+<th>Карта</th>
+<th>Из России</th>
+<th>Инструменты</th>
+<th>Ссылка</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenRouter</td>
+<td>17 моделей с <code>:free</code>, 16 умеют вызывать инструменты</td>
+<td>20 в минуту; 50 в день, после пополнения на $10 — 1000 в день</td>
+<td>не нужна</td>
+<td>своего запрета нет; часть авторов моделей закрывает отдельные страны, VPN запрещён правилами</td>
+<td>да, у 16 из 17</td>
+<td><a href="https://openrouter.ai/docs/api-reference/limits" target="_blank" rel="noopener">openrouter.ai/docs/api-reference/limits</a></td>
+</tr>
+<tr>
+<td>Z.ai (GLM)</td>
+<td>модели GLM-4.7-Flash и GLM-4.5-Flash целиком</td>
+<td>не опубликован</td>
+<td>не проверено</td>
+<td>не проверено</td>
+<td>вероятно, не проверено</td>
+<td><a href="https://docs.z.ai/guides/overview/pricing" target="_blank" rel="noopener">docs.z.ai/guides/overview/pricing</a></td>
+</tr>
+<tr>
+<td>Groq</td>
+<td>gpt-oss-120b, gpt-oss-20b, qwen3.8-27b</td>
+<td>30 в минуту, 1000 в день, 8 тыс. токенов в минуту</td>
+<td>не проверено</td>
+<td>не проверено</td>
+<td>да, все модели</td>
+<td><a href="https://console.groq.com/docs/rate-limits" target="_blank" rel="noopener">console.groq.com/docs/rate-limits</a></td>
+</tr>
+<tr>
+<td>Google Gemini</td>
+<td>Gemini 3.8 Flash, 2.5 Pro и др.</td>
+<td>виден только в личном кабинете</td>
+<td>не нужна</td>
+<td><strong>нет</strong>, России нет в списке стран</td>
+<td>да</td>
+<td><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">ai.google.dev/gemini-api/docs/pricing</a></td>
+</tr>
+<tr>
+<td>Mistral</td>
+<td>бесплатный месячный объём</td>
+<td>виден только в личном кабинете</td>
+<td>не нужна</td>
+<td>не проверено</td>
+<td>да</td>
+<td><a href="https://docs.mistral.ai/admin/billing-usage/usage-limits" target="_blank" rel="noopener">docs.mistral.ai/admin/billing-usage/usage-limits</a></td>
+</tr>
+<tr>
+<td>Cloudflare Workers AI</td>
+<td>10 000 «нейронов» в день (внутренняя единица Cloudflare)</td>
+<td>10 000 нейронов в день</td>
+<td>не проверено</td>
+<td>не проверено</td>
+<td>да, у части моделей</td>
+<td><a href="https://developers.cloudflare.com/workers-ai/platform/pricing/" target="_blank" rel="noopener">developers.cloudflare.com/workers-ai/platform/pricing/</a></td>
+</tr>
+<tr>
+<td>SambaNova</td>
+<td>DeepSeek-V3.2, gpt-oss-120b и др.</td>
+<td>20 запросов в день — для помощника почти ничего</td>
+<td>не нужна</td>
+<td>не проверено</td>
+<td>не проверено</td>
+<td><a href="https://docs.sambanova.ai/docs/en/models/rate-limits" target="_blank" rel="noopener">docs.sambanova.ai/docs/en/models/rate-limits</a></td>
+</tr>
+<tr>
+<td>Cerebras</td>
+<td>только $5 на 30 дней</td>
+<td>5 в минуту</td>
+<td><strong>нужна</strong></td>
+<td>не проверено</td>
+<td>да</td>
+<td><a href="https://inference-docs.cerebras.ai/support/rate-limits" target="_blank" rel="noopener">inference-docs.cerebras.ai/support/rate-limits</a></td>
+</tr>
+<tr>
+<td>NVIDIA (<a href="https://build.nvidia.com" target="_blank" rel="noopener">build.nvidia.com</a>)</td>
+<td>1000 пробных кредитов, с рабочей почтой — до 5000</td>
+<td>не проверено</td>
+<td>не проверено</td>
+<td>не проверено</td>
+<td>не проверено</td>
+<td><a href="https://build.nvidia.com" target="_blank" rel="noopener">build.nvidia.com</a></td>
+</tr>
+</tbody>
+</table></div>
+<p>Пояснения к таблице:</p>
+<ul>
+<li><strong>Groq</strong>: 8 тыс. токенов в минуту, скорее всего, мало для Hermes. Один запрос помощника вместе с описанием инструментов часто длиннее. Это наша оценка, на практике не проверено.</li>
+<li><strong>Google Gemini</strong>: на бесплатном уровне ваши данные идут на улучшение продуктов Google. Документация Hermes предупреждает, что бесплатного ключа хватает на несколько шагов помощника.</li>
+<li><strong>Бесплатного доступа больше нет:</strong> GitHub Models закрыт с 30.07.2026. Hugging Face, Together и Chutes бесплатного уровня не дают.</li>
+</ul>
+<h2 id="r3">Китайские модели</h2>
+<p class="swipe">Таблица листается вбок →</p><div class="tscroll"><table>
+<thead>
+<tr>
+<th>Модель</th>
+<th>Бесплатно</th>
+<th>Вход / выход, $ за 1 млн токенов</th>
+<th>Месяц обычного использования</th>
+<th>Для помощника</th>
+<th>Ссылка</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DeepSeek flash</td>
+<td>стартового бонуса не нашли</td>
+<td>0,30 / 1,20, вне пика вдвое дешевле</td>
+<td>$0,48–0,96</td>
+<td>инструменты есть; прошлая версия — 79 баллов в тесте на исправление кода</td>
+<td><a href="https://api-docs.deepseek.com/quick_start/pricing/" target="_blank" rel="noopener">api-docs.deepseek.com/quick_start/pricing/</a></td>
+</tr>
+<tr>
+<td>DeepSeek v4-pro</td>
+<td>—</td>
+<td>1,32 / 3,96, вне пика вдвое дешевле</td>
+<td>$1,91–3,83</td>
+<td>80,6 балла в том же тесте</td>
+<td>там же</td>
+</tr>
+<tr>
+<td>Qwen3.8-Flash (Alibaba)</td>
+<td>1 млн токенов на каждую модель на 90 дней</td>
+<td>0,15 / 0,47</td>
+<td>$0,44</td>
+<td>инструменты есть</td>
+<td><a href="https://alibabacloud.com/help/en/model-studio/model-pricing" target="_blank" rel="noopener">alibabacloud.com/help/en/model-studio/model-pricing</a></td>
+</tr>
+<tr>
+<td>GLM-4.7-Flash (Z.ai)</td>
+<td><strong>целиком бесплатна</strong></td>
+<td>0 / 0</td>
+<td>$0</td>
+<td>лучшая среди открытых моделей своего размера (по словам разработчика)</td>
+<td><a href="https://docs.z.ai/guides/overview/pricing" target="_blank" rel="noopener">docs.z.ai/guides/overview/pricing</a></td>
+</tr>
+<tr>
+<td>GLM-5.3-Flash (Z.ai)</td>
+<td>—</td>
+<td>0,15 / 0,50</td>
+<td>$0,45</td>
+<td>инструменты есть</td>
+<td>там же</td>
+</tr>
+<tr>
+<td>GLM-5.3 (Z.ai)</td>
+<td>—</td>
+<td>1,40 / 4,40</td>
+<td>$4,12</td>
+<td>флагман</td>
+<td>там же</td>
+</tr>
+<tr>
+<td>Kimi K2.6 (Moonshot)</td>
+<td>нет</td>
+<td>0,95 / 4,00</td>
+<td>$3,10</td>
+<td>инструменты есть</td>
+<td><a href="https://platform.kimi.ai/docs/pricing/chat" target="_blank" rel="noopener">platform.kimi.ai/docs/pricing/chat</a></td>
+</tr>
+<tr>
+<td>MiniMax-M3</td>
+<td>не нашли</td>
+<td>0,30 / 1,20</td>
+<td>$0,96</td>
+<td>80,5 балла в тесте на исправление кода</td>
+<td><a href="https://platform.minimax.io/docs/guides/pricing-paygo" target="_blank" rel="noopener">platform.minimax.io/docs/guides/pricing-paygo</a></td>
+</tr>
+<tr>
+<td>MiniMax-M3.1-Flash</td>
+<td>—</td>
+<td>0,15 / 0,60</td>
+<td>$0,48</td>
+<td>инструменты есть</td>
+<td>там же</td>
+</tr>
+</tbody>
+</table></div>
+<p>Как читать таблицу:</p>
+<ul>
+<li><strong>«Месяц обычного использования»</strong> — это 2 млн токенов на вход и 0,3 млн на выход.</li>
+<li><strong>«Тест на исправление кода»</strong> — SWE-bench Verified: модель чинит настоящие ошибки в программах. Максимум 100 баллов.</li>
+<li><strong>Как подключить к Hermes.</strong> Все пять встроены в Hermes: ключ кладётся в файл <code>~/.hermes/.env</code>. Названия провайдеров и ключей: <code>deepseek</code> (DEEPSEEK_API_KEY), <code>alibaba</code> (DASHSCOPE_API_KEY), <code>zai</code> (GLM_API_KEY), <code>kimi-coding</code> (KIMI_API_KEY), <code>minimax</code> (MINIMAX_API_KEY).</li>
+<li><strong>Регистрация и оплата из России</strong> официально нигде не описаны. Сторонние источники пишут, что сайт DeepSeek из России открывается, а с оплатой бывают сложности. Это не проверено.</li>
+</ul>
+<h2 id="r4">Дешёвые API — сколько стоит месяц</h2>
+<p>Расчёт: вход × цена входа + выход × цена выхода.</p>
+<ul>
+<li>Обычное использование — 2 млн токенов на вход и 0,3 млн на выход в месяц.</li>
+<li>Активное — 10 млн на вход и 1,5 млн на выход.</li>
+</ul>
+<p>Вход намного больше выхода, потому что помощник на каждом шаге заново отправляет модели всю переписку.<br />
+Скидка за повторный текст в расчёт не включена, поэтому это верхняя граница. Провайдеры называют её кэшем. Со скидкой реальный счёт обычно в 1,5–2 раза ниже — это наша оценка.</p>
+<p class="swipe">Таблица листается вбок →</p><div class="tscroll"><table>
+<thead>
+<tr>
+<th>Модель</th>
+<th>Вход / выход, $ за 1 млн</th>
+<th>Обычный месяц</th>
+<th>Активный месяц</th>
+<th>Из России напрямую</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GPT-5-nano (OpenAI)</td>
+<td>0,05 / 0,40</td>
+<td>$0,22</td>
+<td>$1,10</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>Claude Haiku 5.5 (Anthropic)</td>
+<td>0,10 / 0,50; при запросе длиннее 100 тыс. токенов — 0,50 / 2,50</td>
+<td>$0,35, при длинной переписке $1,75</td>
+<td>$1,75</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>Qwen3.8-Flash</td>
+<td>0,15 / 0,47</td>
+<td>$0,44</td>
+<td>$2,21</td>
+<td>не проверено</td>
+</tr>
+<tr>
+<td>GLM-5.3-Flash</td>
+<td>0,15 / 0,50</td>
+<td>$0,45</td>
+<td>$2,25</td>
+<td>не проверено</td>
+</tr>
+<tr>
+<td>DeepSeek flash, вне пика</td>
+<td>0,15 / 0,60</td>
+<td>$0,48</td>
+<td>$2,40</td>
+<td>не проверено</td>
+</tr>
+<tr>
+<td>Gemini 3.1 Flash-Lite (Google)</td>
+<td>0,25 / 1,50</td>
+<td>$0,95</td>
+<td>$4,75</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>DeepSeek flash, пик</td>
+<td>0,30 / 1,20</td>
+<td>$0,96</td>
+<td>$4,80</td>
+<td>не проверено</td>
+</tr>
+<tr>
+<td>MiniMax-M3</td>
+<td>0,30 / 1,20</td>
+<td>$0,96</td>
+<td>$4,80</td>
+<td>не проверено</td>
+</tr>
+<tr>
+<td>GPT-5-mini (OpenAI)</td>
+<td>0,25 / 2,00</td>
+<td>$1,10</td>
+<td>$5,50</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>Gemini 3.8 Flash (Google)</td>
+<td>0,75 / 3,75, с 01.01.2027 вдвое дороже</td>
+<td>$2,63</td>
+<td>$13,13</td>
+<td>нет</td>
+</tr>
+<tr>
+<td>Kimi K2.6</td>
+<td>0,95 / 4,00</td>
+<td>$3,10</td>
+<td>$15,50</td>
+<td>не проверено</td>
+</tr>
+<tr>
+<td>Claude Haiku 4.5</td>
+<td>1,00 / 5,00</td>
+<td>$3,50</td>
+<td>$17,50</td>
+<td>нет</td>
+</tr>
+</tbody>
+</table></div>
+<p>Что из этого следует:</p>
+<ul>
+<li><strong>Итог:</strong> обычный помощник на дешёвой модели стоит меньше доллара в месяц, активный — 2–5 долларов.</li>
+<li><strong>«Нет» в последнем столбце</strong> значит: России нет в официальном списке стран OpenAI, Anthropic и Google.</li>
+<li><strong>Модели OpenAI, Claude и Gemini есть и на OpenRouter</strong>, но и там провайдер модели может закрывать страны. Цены OpenRouter мы не сверяли.</li>
+</ul>
+<h2 id="r5">Hermes на подписке ChatGPT или Claude</h2>
+<p>Если у вас уже оплачена подписка, Hermes иногда может работать на ней — без отдельного ключа и оплаты за токены.</p>
+<p><strong>Кто разрешает, а кто запрещает — коротко:</strong></p>
+<p class="swipe">Таблица листается вбок →</p><div class="tscroll"><table>
+<thead>
+<tr>
+<th>Подписка</th>
+<th>Правила сервиса</th>
+<th>Технически возможно?</th>
+<th>Риск</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ChatGPT Plus / Pro</td>
+<td><strong>разрешено</strong> — OpenAI сама указывает Hermes среди разрешённых приложений</td>
+<td>да, встроенный вход в Hermes</td>
+<td>нет, это официальный путь</td>
+</tr>
+<tr>
+<td>Claude Pro / Max</td>
+<td><strong>запрещено</strong> — подписка только для приложений Anthropic</td>
+<td>да, через 9Router и похожие программы</td>
+<td>блокировка аккаунта без предупреждения</td>
+</tr>
+<tr>
+<td>GitHub Copilot</td>
+<td>не проверено</td>
+<td>да, встроенный вход в Hermes</td>
+<td>неизвестен</td>
+</tr>
+<tr>
+<td>Qwen, MiniMax, SuperGrok, Nous Portal</td>
+<td>вход предусмотрен в Hermes</td>
+<td>да</td>
+<td>не проверено</td>
+</tr>
+<tr>
+<td>Google Gemini</td>
+<td>подписку подключить нельзя — только ключ API</td>
+<td>нет</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p>Честно: подписку Claude к Hermes подключить можно, люди так делают. Но это нарушение правил Anthropic — аккаунт могут заблокировать вместе с подпиской. Решение и риск — ваши.</p>
+<p><strong>ChatGPT Plus / Pro — можно, официально.</strong></p>
+<ul>
+<li><strong>Как подключить:</strong> <code>hermes model</code> → ChatGPT or Codex Subscription, вход через браузер. Или команда <code>hermes auth add openai-codex</code>.</li>
+<li><strong>Что говорит OpenAI:</strong> на странице «Sign in with ChatGPT» Hermes Agent указан среди приложений, которые могут тратить лимиты подписки.</li>
+<li><strong>Лимиты общие с Codex и ChatGPT.</strong> На Plus за 5 часов — от 5 до 45 сообщений самой сильной модели GPT-6 Astra и от 350 до 3000 сообщений лёгкой GPT-6 Luna. Есть и недельный лимит. У Pro пятичасового лимита сейчас нет.</li>
+<li><strong>Из России:</strong> России нет в списке стран OpenAI.</li>
+</ul>
+<p><strong>Claude Pro / Max — лучше не надо.</strong></p>
+<ul>
+<li><strong>Документация Hermes:</strong> вход по подписке работает только на тарифе Max и только за счёт докупленных сверх подписки кредитов. На Pro не работает.</li>
+<li><strong>Правила Anthropic:</strong> вход по подписке предназначен для приложений самой Anthropic. Нарушения компания может пресекать без предупреждения. В феврале 2026 года сторонние программы на подписке были прямо запрещены.</li>
+<li><strong>Законный путь для Max:</strong> с 7 октября 2026 года в Max входят ежемесячные кредиты на API — $100 на Max 5x и $200 на Max 20x. Их получают в Claude Console как обычный ключ и вписывают в Hermes строкой <code>ANTHROPIC_API_KEY=...</code>. На Pro таких кредитов нет.</li>
+</ul>
+<p><strong>Другие подписки, которые Hermes принимает.</strong></p>
+<ul>
+<li>GitHub Copilot, Nous Portal (подписка создателей Hermes), Qwen, MiniMax, xAI SuperGrok — все через <code>hermes model</code>.</li>
+<li>Разрешает ли GitHub пользоваться подпиской Copilot в сторонних помощниках — не проверено.</li>
+</ul>
+<p><strong>Подписку Google Gemini подключить нельзя</strong> — только ключ API.</p>
+<h2 id="r6">NineRouter — это 9Router</h2>
+<p>9Router — бесплатная программа с открытым кодом.</p>
+<ul>
+<li>Репозиторий: <a href="https://github.com/decolua/9router" target="_blank" rel="noopener">github.com/decolua/9router</a>. Сайт: <a href="https://9router.com" target="_blank" rel="noopener">9router.com</a>. 31 тыс. звёзд на GitHub.</li>
+<li>Ставится на ваш компьютер и собирает подписки (Claude, ChatGPT, Copilot), дешёвые и бесплатные сервисы в один адрес. Когда лимит одного источника кончается, сама переключается на следующий.</li>
+</ul>
+<p><strong>Как подключить к Hermes.</strong></p>
+<ol>
+<li>Установить и запустить: <code>npm install -g 9router</code>, затем <code>9router</code>. Панель управления откроется по адресу http://localhost:20128.</li>
+<li>В панели подключить источники и скопировать ключ.</li>
+<li>В Hermes: <code>hermes model</code> → Custom endpoint, адрес <code>http://localhost:20128/v1</code>, ключ из панели.</li>
+</ol>
+<p><strong>Риски — серьёзные.</strong></p>
+<ul>
+<li><strong>Дыры в безопасности.</strong> С мая по июль 2026 года в программе нашли 19 уязвимостей, 6 из них критические. Среди них — захват компьютера извне и утечка всех ключей.</li>
+<li><strong>Слабая защита по умолчанию.</strong> Пароль панели — <code>123456</code>. Ключ на входе в программу не проверяется, пока не включить это отдельно.</li>
+<li><strong>Ключи лежат открыто.</strong> Независимая проверка StationX (июль 2026) показала, что токены подписок хранятся на диске открытым текстом.</li>
+<li><strong>Блокировки аккаунтов.</strong> Пользователи пишут о блокировках. Подключать так подписку Claude — прямое нарушение правил Anthropic.</li>
+</ul>
+<p><strong>Вывод.</strong> Для ChatGPT 9Router не нужен: в Hermes есть официальный вход. Если всё же пробовать — только без подписки Claude:</p>
+<ul>
+<li>сменить пароль <code>123456</code>;</li>
+<li>включить проверку ключа (<code>REQUIRE_API_KEY=true</code>);</li>
+<li>не открывать программу в интернет;</li>
+<li>не включать облачную синхронизацию.</li>
+</ul>
+<h2 id="r7">Локальные модели — нейросеть на своём компьютере</h2>
+<p>Ollama (<a href="https://ollama.com" target="_blank" rel="noopener">ollama.com</a>) и LM Studio (<a href="https://lmstudio.ai" target="_blank" rel="noopener">lmstudio.ai</a>) запускают модель прямо на компьютере. Это бесплатно, работает без интернета, данные никуда не уходят.</p>
+<p><strong>Когда имеет смысл:</strong> личные и рабочие данные, которые нельзя отправлять в облако, или работа без интернета. Как основной «мозг» помощника модели такого размера заметно слабее облачных — это наша оценка.</p>
+<p><strong>Какой нужен компьютер.</strong> Оценка по размерам файлов моделей, в скобках — сколько весит модель:</p>
+<ul>
+<li>маленькая модель (8B, ~5 ГБ) — Mac на Apple Silicon с 16 ГБ памяти;</li>
+<li>средняя (14B, ~9 ГБ) — 16–24 ГБ;</li>
+<li>крупная (30B, ~19 ГБ) — от 32 ГБ.</li>
+</ul>
+<p><strong>Ловушка с объёмом памяти модели.</strong> Hermes требует, чтобы модель держала в памяти не меньше 64 тыс. токенов разговора, иначе не запустится.</p>
+<ul>
+<li>Ollama по умолчанию даёт всего 4 тыс. Запускайте так: <code>OLLAMA_CONTEXT_LENGTH=64000 ollama serve</code>.</li>
+<li>Из семейства Qwen3 без ухищрений подходит только <code>qwen3:30b</code>.</li>
+</ul>
+<p><strong>Как подключить к Hermes:</strong></p>
+<ul>
+<li>проще всего: <code>hermes model</code> → Local models, Hermes сам подберёт модель под ваш компьютер;</li>
+<li>Ollama: <code>hermes model</code> → Custom endpoint, адрес <code>http://localhost:11434/v1</code>;</li>
+<li>LM Studio: <code>hermes model</code> → LM Studio.</li>
+</ul>
+<h2 id="r8">Как выбрать за 30 секунд</h2>
+<div class="scheme"><svg id="shema" width="100%" xmlns="http://www.w3.org/2000/svg" class="flowchart" style="max-width: 883.484375px;" viewBox="0 0 883.484375 714" role="graphics-document document" aria-roledescription="flowchart-v2"><style>#shema{font-family:-apple-system,Helvetica Neue,Arial,sans-serif;font-size:15px;fill:#303936;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#shema .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#shema .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#shema .error-icon{fill:hsl(228, 45.4545454545%, 100%);}#shema .error-text{fill:#000000;stroke:#000000;}#shema .edge-thickness-normal{stroke-width:1px;}#shema .edge-thickness-thick{stroke-width:3.5px;}#shema .edge-pattern-solid{stroke-dasharray:0;}#shema .edge-thickness-invisible{stroke-width:0;fill:none;}#shema .edge-pattern-dashed{stroke-dasharray:3;}#shema .edge-pattern-dotted{stroke-dasharray:2;}#shema .marker{fill:#6E7671;stroke:#6E7671;}#shema .marker.cross{stroke:#6E7671;}#shema svg{font-family:-apple-system,Helvetica Neue,Arial,sans-serif;font-size:15px;}#shema p{margin:0;}#shema .label{font-family:-apple-system,Helvetica Neue,Arial,sans-serif;color:#303936;}#shema .cluster-label text{fill:#000000;}#shema .cluster-label span{color:#000000;}#shema .cluster-label span p{background-color:transparent;}#shema .label text,#shema span{fill:#303936;color:#303936;}#shema .node rect,#shema .node circle,#shema .node ellipse,#shema .node polygon,#shema .node path{fill:#FCFBF7;stroke:#C3542B;stroke-width:1px;}#shema .rough-node .label text,#shema .node .label text,#shema .image-shape .label,#shema .icon-shape .label{text-anchor:middle;}#shema .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#shema .rough-node .label,#shema .node .label,#shema .image-shape .label,#shema .icon-shape .label{text-align:center;}#shema .node.clickable{cursor:pointer;}#shema .root .anchor path{fill:#6E7671!important;stroke-width:0;stroke:#6E7671;}#shema .arrowheadPath{fill:#0b0b0b;}#shema .edgePaths .path{stroke:#6E7671;stroke-width:1px;}#shema .flowchart-link{stroke:#6E7671;fill:none;}#shema .edgeLabel{background-color:#F5F3EE;text-align:center;}#shema .edgeLabel p{background-color:#F5F3EE;}#shema .edgeLabel rect{opacity:0.5;background-color:#F5F3EE;fill:#F5F3EE;}#shema .labelBkg{background-color:rgba(245, 243, 238, 0.5);}#shema .cluster rect{fill:hsl(228, 45.4545454545%, 100%);stroke:hsl(228, 5.4545454545%, 90%);stroke-width:1px;}#shema .cluster text{fill:#000000;}#shema .cluster span{color:#000000;}#shema .node .collapsed-indicator{fill:hsl(228, 5.4545454545%, 90%);stroke:none;opacity:0.6;}#shema .node .collapsed-separator{stroke:hsl(228, 5.4545454545%, 90%);stroke-width:0.75px;}#shema div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system,Helvetica Neue,Arial,sans-serif;font-size:12px;background:hsl(228, 45.4545454545%, 100%);border:1px solid hsl(228, 5.4545454545%, 90%);border-radius:2px;pointer-events:none;z-index:100;}#shema .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#303936;}#shema rect.text{fill:none;stroke-width:0;}#shema .icon-shape,#shema .image-shape{background-color:#F5F3EE;text-align:center;}#shema .icon-shape p,#shema .image-shape p{background-color:#F5F3EE;padding:2px;}#shema .icon-shape .label rect,#shema .image-shape .label rect{opacity:0.5;background-color:#F5F3EE;fill:#F5F3EE;}#shema .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#shema .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#shema .node .neo-node{stroke:#C3542B;}#shema [data-look="neo"].node rect,#shema [data-look="neo"].cluster rect,#shema [data-look="neo"].node polygon{stroke:url(#shema-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#shema [data-look="neo"].swimlane.cluster rect{filter:none;}#shema [data-look="neo"].node path{stroke:url(#shema-gradient);stroke-width:1px;}#shema [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#shema [data-look="neo"].node .neo-line path{stroke:#C3542B;filter:none;}#shema [data-look="neo"].node circle{stroke:url(#shema-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#shema [data-look="neo"].node circle .state-start{fill:#000000;}#shema [data-look="neo"].icon-shape .icon{fill:url(#shema-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#shema [data-look="neo"].icon-shape .icon-neo path{stroke:url(#shema-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#shema :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}</style><g><marker id="shema_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="shema_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></path></marker><marker id="shema_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto"><path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></path></marker><marker id="shema_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto"><polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></polygon></marker><marker id="shema_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="shema_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"></circle></marker><marker id="shema_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="shema_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"></circle></marker><marker id="shema_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="shema_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"></path></marker><marker id="shema_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5;"></path></marker><marker id="shema_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5; stroke-dasharray: 1, 0;"></path></marker><g class="root"><g class="clusters"></g><g class="edgePaths"><path d="M213.377,83L200.814,88.917C188.251,94.833,163.126,106.667,150.563,117.833C138,129,138,139.5,138,144.75L138,150" id="shema-L_A_B_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_A_B_0" data-points="W3sieCI6MjEzLjM3NjcxMjMyODc2NzEzLCJ5Ijo4M30seyJ4IjoxMzgsInkiOjExOC41fSx7IngiOjEzOCwieSI6MTU0fV0=" data-look="classic" marker-end="url(#shema_flowchart-v2-pointEnd)"></path><path d="M372.623,83L385.186,88.917C397.749,94.833,422.874,106.667,435.437,117.833C448,129,448,139.5,448,144.75L448,150" id="shema-L_A_C_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_A_C_0" data-points="W3sieCI6MzcyLjYyMzI4NzY3MTIzMjksInkiOjgzfSx7IngiOjQ0OCwieSI6MTE4LjV9LHsieCI6NDQ4LCJ5IjoxNTR9XQ==" data-look="classic" marker-end="url(#shema_flowchart-v2-pointEnd)"></path><path d="M368.377,229L355.814,234.917C343.251,240.833,318.126,252.667,305.563,263.833C293,275,293,285.5,293,290.75L293,296" id="shema-L_C_D_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_C_D_0" data-points="W3sieCI6MzY4LjM3NjcxMjMyODc2NzEsInkiOjIyOX0seyJ4IjoyOTMsInkiOjI2NC41fSx7IngiOjI5MywieSI6MzAwfV0=" data-look="classic" marker-end="url(#shema_flowchart-v2-pointEnd)"></path><path d="M527.623,229L540.186,234.917C552.749,240.833,577.874,252.667,590.437,263.833C603,275,603,285.5,603,290.75L603,296" id="shema-L_C_E_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_C_E_0" data-points="W3sieCI6NTI3LjYyMzI4NzY3MTIzMjksInkiOjIyOX0seyJ4Ijo2MDMsInkiOjI2NC41fSx7IngiOjYwMywieSI6MzAwfV0=" data-look="classic" marker-end="url(#shema_flowchart-v2-pointEnd)"></path><path d="M537.238,375L524.451,382.292C511.664,389.583,486.09,404.167,473.303,419.958C460.516,435.75,460.516,452.75,460.516,461.25L460.516,469.75" id="shema-L_E_F_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_E_F_0" data-points="W3sieCI6NTM3LjIzNzk4MDc2OTIzMDcsInkiOjM3NX0seyJ4Ijo0NjAuNTE1NjI1LCJ5Ijo0MTguNzV9LHsieCI6NDYwLjUxNTYyNSwieSI6NDczLjc1fV0=" data-look="classic" marker-end="url(#shema_flowchart-v2-pointEnd)"></path><path d="M668.762,375L681.549,382.292C694.336,389.583,719.91,404.167,732.697,418.083C745.484,432,745.484,445.25,745.484,451.875L745.484,458.5" id="shema-L_E_G_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_E_G_0" data-points="W3sieCI6NjY4Ljc2MjAxOTIzMDc2OTMsInkiOjM3NX0seyJ4Ijo3NDUuNDg0Mzc1LCJ5Ijo0MTguNzV9LHsieCI6NzQ1LjQ4NDM3NSwieSI6NDYyLjV9XQ==" data-look="classic" marker-end="url(#shema_flowchart-v2-pointEnd)"></path><path d="M745.484,537.5L745.484,543.417C745.484,549.333,745.484,561.167,745.484,572.333C745.484,583.5,745.484,594,745.484,599.25L745.484,604.5" id="shema-L_G_H_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_G_H_0" data-points="W3sieCI6NzQ1LjQ4NDM3NSwieSI6NTM3LjV9LHsieCI6NzQ1LjQ4NDM3NSwieSI6NTczfSx7IngiOjc0NS40ODQzNzUsInkiOjYwOC41fV0=" data-look="classic" marker-end="url(#shema_flowchart-v2-pointEnd)"></path></g><g class="edgeLabels"><g class="edgeLabel" transform="translate(138, 118.5)"><g class="label" data-id="L_A_B_0" transform="translate(0, -9.5)"><g><rect class="background" style="" x="-10.4453125" y="-1" width="20.890625" height="21"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">да</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(448, 118.5)"><g class="label" data-id="L_A_C_0" transform="translate(0, -9.5)"><g><rect class="background" style="" x="-13.703125" y="-1" width="27.40625" height="21"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">нет</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(293, 264.5)"><g class="label" data-id="L_C_D_0" transform="translate(0, -9.5)"><g><rect class="background" style="" x="-10.4453125" y="-1" width="20.890625" height="21"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">да</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(603, 264.5)"><g class="label" data-id="L_C_E_0" transform="translate(0, -9.5)"><g><rect class="background" style="" x="-13.703125" y="-1" width="27.40625" height="21"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">нет</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(460.515625, 418.75)"><g class="label" data-id="L_E_F_0" transform="translate(0, -17.75)"><g><rect class="background" style="" x="-87.7421875" y="-1" width="175.484375" height="37.5"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">да,</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> и</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> есть</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> компьютер</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> от</tspan></tspan><tspan class="text-outer-tspan row" x="0" y="1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">16–32</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> ГБ</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(745.484375, 418.75)"><g class="label" data-id="L_E_G_0" transform="translate(0, -9.5)"><g><rect class="background" style="" x="-13.703125" y="-1" width="27.40625" height="21"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">нет</tspan></tspan></text></g></g></g><g class="edgeLabel" transform="translate(745.484375, 573)"><g class="label" data-id="L_G_H_0" transform="translate(0, -9.5)"><g><rect class="background" style="" x="-39.2890625" y="-1" width="78.578125" height="21"></rect><text y="-10.1" text-anchor="middle" style=""><tspan class="text-outer-tspan row" x="0" y="-0.1em" dy="1.1em" text-anchor="middle"><tspan font-style="normal" class="text-inner-tspan" font-weight="normal">не</tspan><tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> хватает</tspan></tspan></text></g></g></g></g><g class="nodes"><g class="node default" id="shema-flowchart-A-0" data-look="classic" transform="translate(293, 45.5)"><rect class="basic label-container" style="" x="-130" y="-37.5" width="260" height="75"></rect><g class="label" style="" transform="translate(-100, -22.5)"><rect></rect><foreignObject width="200" height="45"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel"><p>Есть оплаченный ChatGPT Plus или Pro?</p></span></div></foreignObject></g></g><g class="node default" id="shema-flowchart-B-1" data-look="classic" transform="translate(138, 191.5)"><rect class="basic label-container" style="" x="-130" y="-37.5" width="260" height="75"></rect><g class="label" style="" transform="translate(-100, -22.5)"><rect></rect><foreignObject width="200" height="45"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel"><p>hermes model → ChatGPT or Codex Subscription</p></span></div></foreignObject></g></g><g class="node default" id="shema-flowchart-C-3" data-look="classic" transform="translate(448, 191.5)"><rect class="basic label-container" style="" x="-130" y="-37.5" width="260" height="75"></rect><g class="label" style="" transform="translate(-100, -22.5)"><rect></rect><foreignObject width="200" height="45"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel"><p>Готовы платить 1–5 $ в месяц?</p></span></div></foreignObject></g></g><g class="node default" id="shema-flowchart-D-5" data-look="classic" transform="translate(293, 337.5)"><rect class="basic label-container" style="" x="-130" y="-37.5" width="260" height="75"></rect><g class="label" style="" transform="translate(-100, -22.5)"><rect></rect><foreignObject width="200" height="45"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel"><p>DeepSeek flash или GLM-5.3-Flash / Qwen3.8-Flash</p></span></div></foreignObject></g></g><g class="node default" id="shema-flowchart-E-7" data-look="classic" transform="translate(603, 337.5)"><rect class="basic label-container" style="" x="-130" y="-37.5" width="260" height="75"></rect><g class="label" style="" transform="translate(-100, -22.5)"><rect></rect><foreignObject width="200" height="45"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel"><p>Данные нельзя отправлять в облако?</p></span></div></foreignObject></g></g><g class="node default" id="shema-flowchart-F-9" data-look="classic" transform="translate(460.515625, 500)"><rect class="basic label-container" style="" x="-104.96875" y="-26.25" width="209.9375" height="52.5"></rect><g class="label" style="" transform="translate(-74.96875, -11.25)"><rect></rect><foreignObject width="149.9375" height="22.5"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table-cell; white-space: nowrap; line-height: 1.5; max-width: 200px; text-align: center;"><span class="nodeLabel"><p>Ollama или LM Studio</p></span></div></foreignObject></g></g><g class="node default" id="shema-flowchart-G-11" data-look="classic" transform="translate(745.484375, 500)"><rect class="basic label-container" style="" x="-130" y="-37.5" width="260" height="75"></rect><g class="label" style="" transform="translate(-100, -22.5)"><rect></rect><foreignObject width="200" height="45"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel"><p>OpenRouter :free — 50 запросов в день</p></span></div></foreignObject></g></g><g class="node default" id="shema-flowchart-H-13" data-look="classic" transform="translate(745.484375, 657.25)"><rect class="basic label-container" style="" x="-130" y="-48.75" width="260" height="97.5"></rect><g class="label" style="" transform="translate(-100, -33.75)"><rect></rect><foreignObject width="200" height="67.5"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 200px; text-align: center; width: 200px;"><span class="nodeLabel"><p>GLM-4.7-Flash на z.ai или пополнить OpenRouter на 10 $ → 1000 в день</p></span></div></foreignObject></g></g></g></g></g><defs><filter id="shema-drop-shadow" height="130%" width="130%"><feDropShadow dx="4" dy="4" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><defs><filter id="shema-drop-shadow-small" height="150%" width="150%"><feDropShadow dx="2" dy="2" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"></feDropShadow></filter></defs><linearGradient id="shema-gradient" gradientUnits="objectBoundingBox" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#C3542B" stop-opacity="1"></stop><stop offset="100%" stop-color="hsl(-72, 5.4545454545%, 87.8431372549%)" stop-opacity="1"></stop></linearGradient></svg></div>
+
+<p>Если схема не отображается:</p>
+<ol>
+<li><strong>Есть ChatGPT Plus или Pro?</strong> Подключайте подписку.</li>
+<li><strong>Готовы платить 1–5 долларов в месяц?</strong> Берите DeepSeek flash или GLM-5.3-Flash.</li>
+<li><strong>Данные нельзя отправлять в облако?</strong> Ollama или LM Studio на своём компьютере.</li>
+<li><strong>Иначе</strong> — OpenRouter с бесплатными моделями. Не хватает 50 запросов в день — GLM-4.7-Flash или пополнение OpenRouter на $10.</li>
+</ol>
+<h2 id="r9">Важно</h2>
+<ul>
+<li>Все цифры проверены 22.10.2026 по официальным страницам.</li>
+<li>Цены и лимиты меняются часто, а бесплатные модели появляются и исчезают. Перед оплатой сверяйтесь по ссылкам.</li>
+<li>«Не проверено» в таблицах значит, что официального подтверждения мы не нашли.</li>
+<li>Ключи вводите только на официальных сайтах и в файл <code>~/.hermes/.env</code>, не в чат.</li>
+<li>Любую оплату подтверждайте сами.</li>
+</ul>
+  <div class="btns">
+    <a class="btn sec" href="hermes-modeli.pdf" download>Скачать PDF</a>
+    <a class="btn sec" href="../">← К комплекту Hermes</a>
+  </div>
+  <footer>Андрей Зенин · <a href="https://zeninandrey.ru/">zeninandrey.ru</a></footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html><html lang="ru"><head><meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-MQeqqwLmTqYgGSImWO16btjMThTNbkqtSjtfVFUxFUw='; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Шаблон промпта для гиперреалистичных аватаров</title><style>
+:root{--fon:#29231E;--temn:#1d1915;--pl:#3a3027;--tx:#F4EDE4;--tih:#d9cbb8;--am:#F2A93B;--na:#241c14}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fon);color:var(--tx);font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+h1,h2{letter-spacing:-.02em;margin:0}
+code,pre{font-family:Menlo,Consolas,monospace}
+.am{color:var(--am)}
+
+body{background:var(--fon);padding:32px 16px 64px}
+main{max-width:760px;margin:0 auto}
+.k{color:var(--am);font-weight:700;margin-bottom:12px}
+h1{font-size:38px;line-height:1.1}h2{font-size:27px;margin:44px 0 10px}
+p,li{font-size:18px;line-height:1.5;color:var(--tih)}li{margin-bottom:10px}li b{color:var(--tx)}
+.b{position:relative;background:var(--temn);border:1px solid #4a3b2c;border-radius:12px;margin:14px 0}
+pre{margin:0;padding:54px 18px 18px;white-space:pre-wrap;word-break:break-word;font-size:15px;line-height:1.42;color:var(--tx)}
+button{position:absolute;top:10px;right:10px;border:0;border-radius:999px;padding:9px 16px;background:var(--am);color:var(--na);font-weight:700;font-size:15px;cursor:pointer}
+a.d{display:inline-block;margin-top:14px;padding:13px 22px;border-radius:999px;background:var(--pl);color:var(--tx);text-decoration:none;font-weight:700}
+a{color:var(--am)}
+</style></head><body><main>
+<div class="k">Подарок к ролику «19 приёмов»</div><h1>Шаблон промпта для гиперреалистичных аватаров</h1>
+<p>Секрет — подробно описать всё в промпте: текстуру кожи, взгляд, свет, мимику и движения. Даже звук.</p>
+<a class="d" href="shablon-prompta-avatary.pdf" download>Скачать PDF</a>
+<h2>Шаблон</h2><p>Заполните значения в квадратных скобках.</p><div class="b"><button data-c="t">Скопировать</button><pre id="t">{
+  &quot;кто в кадре&quot;: &quot;[кто это: возраст, внешность, одежда]&quot;,
+  &quot;место&quot;: &quot;[где снято: ванная, улица, кухня]&quot;,
+  &quot;внешность&quot;: {
+    &quot;кожа&quot;: &quot;естественная текстура: видны поры и мелкие неровности, без сглаживания&quot;,
+    &quot;взгляд&quot;: &quot;живой, с эмоциями, естественно моргает&quot;
+  },
+  &quot;свет&quot;: &quot;обычное освещение этого места, как на съёмке с телефона&quot;,
+  &quot;мимика&quot;: &quot;меняется вместе с речью&quot;,
+  &quot;движения&quot;: &quot;естественные жесты и лёгкие движения головы, без повторов&quot;,
+  &quot;речь&quot;: &quot;[текст, который произносит человек]&quot;,
+  &quot;звук&quot;: {
+    &quot;голос&quot;: &quot;как записано на телефон в этом месте&quot;,
+    &quot;окружение&quot;: &quot;[эхо в ванной / ветер и машины на улице]&quot;
+  }
+}</pre></div>
+<h2>Как получить свой промпт</h2><ol><li><b>Опишите сцену.</b> Своими словами: кто в кадре, где находится, что говорит. Подойдёт одна-две фразы.</li><li><b>Получите JSON.</b> Вставьте промпт-помощник в любой чат с нейросетью и подставьте свою идею.</li><li><b>Сгенерируйте видео.</b> Вставьте готовый JSON в генератор видео. Не понравилась деталь — поменяйте только этот параметр.</li></ol>
+<h2>Промпт-помощник</h2><p>Вставьте в чат с нейросетью и подставьте свою идею.</p><div class="b"><button data-c="p">Скопировать</button><pre id="p">Ты готовишь промпт для генератора видео с реалистичным человеком.
+
+Моя идея сцены: [опишите своими словами: кто в кадре, где находится, что говорит или рекламирует].
+
+Заполни этот JSON под мою идею. Каждое значение опиши конкретно: текстуру кожи, взгляд, свет, мимику, движения и звук места. Не добавляй других разделов. Верни только JSON.
+
+{
+  &quot;кто в кадре&quot;: &quot;[кто это: возраст, внешность, одежда]&quot;,
+  &quot;место&quot;: &quot;[где снято: ванная, улица, кухня]&quot;,
+  &quot;внешность&quot;: {
+    &quot;кожа&quot;: &quot;естественная текстура: видны поры и мелкие неровности, без сглаживания&quot;,
+    &quot;взгляд&quot;: &quot;живой, с эмоциями, естественно моргает&quot;
+  },
+  &quot;свет&quot;: &quot;обычное освещение этого места, как на съёмке с телефона&quot;,
+  &quot;мимика&quot;: &quot;меняется вместе с речью&quot;,
+  &quot;движения&quot;: &quot;естественные жесты и лёгкие движения головы, без повторов&quot;,
+  &quot;речь&quot;: &quot;[текст, который произносит человек]&quot;,
+  &quot;звук&quot;: {
+    &quot;голос&quot;: &quot;как записано на телефон в этом месте&quot;,
+    &quot;окружение&quot;: &quot;[эхо в ванной / ветер и машины на улице]&quot;
+  }
+}</pre></div>
+<h2>Профессиональная подача вашим голосом</h2><p>Нужен готовый клон вашего голоса в ElevenLabs.</p><ol><li><b>Запишите подачу.</b> Попросите актёра или помощника прочитать текст с нужной интонацией, эмоциями и паузами.</li><li><b>Откройте Voice Changer.</b> В ElevenLabs загрузите эту запись в Voice Changer.</li><li><b>Выберите свой клон.</b> Выберите клонированный голос и получите запись: подача остаётся, звучит ваш голос.</li></ol>
+<h2>Хотите такой контент-завод под ключ?</h2><p>Обсудить проект и условия: <a href="https://t.me/andreybiz">@andreybiz</a></p>
+</main><script>
+document.querySelectorAll('button[data-c]').forEach(function(b){b.onclick=function(){var t=document.getElementById(b.dataset.c).innerText;
+function ok(){b.textContent='Скопировано';setTimeout(function(){b.textContent='Скопировать'},1500)}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb)}else{fb()}
+function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove();ok()}
+}});
+</script></body></html>

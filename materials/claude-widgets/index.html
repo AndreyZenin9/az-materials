@@ -1,0 +1,50 @@
+<!doctype html><html lang="ru"><head><meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-o4E0/SZBdgFrTvdGTRq8D7F6gSdjkXnjeJZoyCCL8jo='; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>8 готовых запросов для виджетов Claude · Андрей Зенин</title>
+<meta name="description" content="От встречи в календаре до заказов к отправке. Скопируй запрос в чат Claude или скачай все восемь в PDF.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f3ee;color:#142e36;font:18px/1.45 'Helvetica Neue',Arial,sans-serif}
+main{max-width:820px;margin:auto;padding:clamp(12px,3vw,24px)}h1,h2{letter-spacing:-.037em;line-height:1.08;text-wrap:balance;margin:16px 0}
+h1{font-size:clamp(34px,6vw,56px)}h2{font-size:clamp(26px,4vw,38px)}a{color:#096657;text-underline-offset:4px}
+header,b{font-size:14px;font-weight:700;letter-spacing:.05em;color:#a43e1f;text-transform:uppercase}
+nav{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 12px;margin:18px 0}nav a{padding:6px 0;text-decoration:none;border-bottom:1px solid #cbdcd7}
+nav b{margin-right:6px}article{background:white;border-radius:20px;padding:clamp(18px,4vw,38px);margin:18px 0;scroll-margin:12px}
+article div{display:flex;gap:15px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:16px}
+article p{font-size:1.1em}button,.pdf{background:#096657;border:none;border-radius:10px;color:white;padding:13px 17px;font:600 16px/1.25 Arial;cursor:pointer;text-decoration:none;display:inline-block}
+button:hover,.pdf:hover{background:#064538}aside{color:#096657;border-top:1px solid #cbdcd7;padding-top:14px;margin-top:22px;font-size:.94em}
+#top{padding:18px 6px 8px}small{display:block;margin:20px 0}input{font:inherit;width:100%;border:1px solid #86a29c;border-radius:9px;padding:11px}
+@media(max-width:640px){nav{grid-template-columns:1fr;gap:2px}body{font-size:16px}header{font-size:12px}article div{font-size:14px}}
+</style><main><div id="top"><header>Андрей Зенин &nbsp; / &nbsp; iPhone и Android</header>
+<h1>8 готовых запросов для виджетов Claude</h1>
+<p>Обнови Claude, скопируй запрос в обычный чат и добавь готовый виджет на главный экран. Для первого опыта без подключений подойдёт <a href="#p5">счётчик обещаний</a>.</p>
+<a class="pdf" href="claude-widgets-8.pdf" download>Скачать PDF · 4 страницы</a>
+<small>Функция в бете на Pro, Max и Ultra. Проверь разрешения и начни с тестовых данных. Подключай только то, чем вправе делиться. Обновления расходуют лимиты подписки.</small>
+<input type="search" placeholder="Найти запрос, например Gmail" aria-label="Найти запрос"><nav><a href="#p1"><b>01</b> Перед созвоном</a><a href="#p2"><b>02</b> Письма про счёт</a><a href="#p3"><b>03</b> Заказы к отправке</a><a href="#p4"><b>04</b> До приезда курьера</a><a href="#p5"><b>05</b> Обещал и отправил</a><a href="#p6"><b>06</b> Где не прошла оплата</a><a href="#p7"><b>07</b> До запуска</a><a href="#p8"><b>08</b> Что заказывать у поставщика</a></nav><span role="status"></span></div><article id="p1"><header>01 &nbsp; / &nbsp; Календарь</header>
+<h2>Перед созвоном</h2><p>Сделай виджет на главный экран. Из ближайшей встречи моего календаря покажи время, что я обещал клиенту и ссылку на расчёт из описания. Добавь кнопку входа, если в событии есть ссылка на звонок. Если обещание не записано, так и напиши. Скрой имена и контакты.</p><div><button aria-live="polite">Скопировать запрос</button><a href="#top">К списку ↑</a></div>
+<aside>В описании встречи укажи, что обещал и где лежит расчёт.</aside></article><article id="p2"><header>02 &nbsp; / &nbsp; Gmail</header>
+<h2>Письма про счёт</h2><p>Сделай виджет для главного экрана. В Gmail за последние семь дней найди просьбы выставить счёт, где после просьбы нет моего ответа в этой цепочке. Учитывай прочитанные. Исключи рассылки. Покажи время ожидания и ссылку на цепочку. По нажатию предложи черновик без выдуманных сумм. Ничего не отправляй.</p><div><button aria-live="polite">Скопировать запрос</button><a href="#top">К списку ↑</a></div>
+<aside>Для проверки возьми письмо, которое уже прочитал, но оставил без ответа.</aside></article><article id="p3"><header>03 &nbsp; / &nbsp; Google Таблицы</header>
+<h2>Заказы к отправке</h2><p>Сделай виджет для главного экрана по листу «Заказы» в Google Таблицах. Только чтение. Отбери строки, где статус To ship. Покажи номера заказов, количество и сумму в долларах с центами. Не включай Shipped. Если данные недоступны, покажи «Нет данных». Укажи время обновления.</p><div><button aria-live="polite">Скопировать запрос</button><a href="#top">К списку ↑</a></div>
+<aside>Замени «Заказы», To ship, Shipped и валюту на свои значения.</aside></article><article id="p4"><header>04 &nbsp; / &nbsp; Google Таблицы</header>
+<h2>До приезда курьера</h2><p>Сделай виджет по одной таблице заказов. Поля — номер, статус, крайний срок передачи курьеру с датой и временем, сумма. Покажи неотправленные заказы со сроком сегодня и просроченные отдельно. Сортируй по ближайшему сроку. Строки без срока отметь отдельно. Ничего не изменяй.</p><div><button aria-live="polite">Скопировать запрос</button><a href="#top">К списку ↑</a></div>
+<aside>Внеси в таблицу дату и время для каждого заказа. Проверь, куда попал заказ со вчерашним сроком.</aside></article><article id="p5"><header>05 &nbsp; / &nbsp; Без подключений</header>
+<h2>Обещал и отправил</h2><p>Сделай виджет с двумя счётчиками за день «Обещал» и «Отправил». Две кнопки +1, отмена последнего нажатия, крупно разница. Обнулять только по моему подтверждению. Никаких внешних подключений.</p><div><button aria-live="polite">Скопировать запрос</button><a href="#top">К списку ↑</a></div>
+<aside>Попробуй нажать «Обещал» четыре раза и «Отправил» два. Должно остаться два предложения.</aside></article><article id="p6"><header>06 &nbsp; / &nbsp; Обезличенная таблица</header>
+<h2>Где не прошла оплата</h2><p>Сделай виджет по одной таблице попыток оплаты. Поля — код заказа, время, статус. За последние сутки найди заказы с ошибкой, по которым затем не было успешной оплаты. Не дублируй повторные ошибки. Выведи только количество, время последнего обновления и ссылку на отчёт. Если данных нет, покажи «Нет данных». Только чтение.</p><div><button aria-live="polite">Скопировать запрос</button><a href="#top">К списку ↑</a></div>
+<aside>Для проверки возьми заказ с ошибкой и последующей оплатой. Он не должен попасть в итог.</aside></article><article id="p7"><header>07 &nbsp; / &nbsp; Список из чата</header>
+<h2>До запуска</h2><p>Сделай виджет с обратным отсчётом до моего запуска 14 января 2027 года. Три задачи с отметками о выполнении — проверить форму заказа, сделать тестовую оплату, проверить выдачу доступа. Крупно покажи ближайшую незакрытую задачу.</p><div><button aria-live="polite">Скопировать запрос</button><a href="#top">К списку ↑</a></div>
+<aside>Перед отправкой замени дату запуска и три задачи на свои.</aside></article><article id="p8"><header>08 &nbsp; / &nbsp; Android · таблица магазина</header>
+<h2>Что заказывать у поставщика</h2><p>Сделай виджет для Android по таблице магазина с колонками «Товар», «Продано за день», «Свободный остаток». Покажи лидера по количеству продаж рядом с его остатком. Добавь прокрутку и поле для вопроса о товарах. Не додумывай остатки, если колонка пустая.</p><div><button aria-live="polite">Скопировать запрос</button><a href="#top">К списку ↑</a></div>
+<aside>Проверь на товаре с пустой ячейкой. Пустое поле и нулевой остаток означают разное.</aside></article>
+<footer>Андрей Зенин · декабрь 2026</footer></main>
+<script>
+const input=document.querySelector('input'),links=[...document.querySelectorAll('nav a')];
+input.oninput=()=>{const q=input.value.trim().toLowerCase().replaceAll('ё','е');let found=0;
+links.forEach(a=>{const match=document.querySelector(a.hash).textContent.toLowerCase().replaceAll('ё','е').includes(q);
+a.hidden=!match;if(match)found++});
+document.querySelector('[role=status]').textContent=found?'':'Попробуй другое слово. Все запросы ниже.'};
+for(const btn of document.querySelectorAll('button')) btn.onclick=async()=>{
+const p=btn.closest('article').querySelector('p');
+try{await navigator.clipboard.writeText(p.textContent);btn.textContent='Скопировано'}
+catch{const sel=getSelection();sel.removeAllRanges();sel.selectAllChildren(p);btn.textContent='Скопируй выделенное'}
+setTimeout(()=>btn.textContent='Скопировать запрос',2600)}
+</script></html>

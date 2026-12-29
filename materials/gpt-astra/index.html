@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ru"><head><meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'unsafe-inline'; script-src 'sha256-eE42i59GdQdJxp0Iayh+Nk2x7TtTQvSCmWoCaM1pxu8='; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPT-6.3 Astra против Claude — все таблицы и сравнения из видео</title>
+<meta name="description" content="Подарок к видео Андрея Зенина: цена одной задачи, программирование, где Astra первая и где нет, постоянный режим, как включить.">
+<meta property="og:url" content="/az-materials/materials/gpt-astra/"><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="GPT-6.3 Astra против Claude — все таблицы и сравнения">
+<meta property="og:description" content="$1 против $2,45 за задачу, тесты, постоянный режим и как включить за минуту.">
+<meta property="og:image" content="/az-materials/materials/gpt-astra/og-v1.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:site_name" content="Андрей Зенин"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="/az-materials/materials/gpt-astra/og-v1.png">
+<link rel="icon" type="image/svg+xml" href="/az-materials/assets/favicon.svg">
+<style>
+:root{--paper:#F6F4EF;--ink:#15161A;--muted:#6B675D;--line:#E3DFD5;--acc:#2E5BFF;--acc-l:#E8EDFF;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5}
+a{color:var(--acc)}
+.wrap{max-width:1000px;margin:0 auto;padding:40px 22px 80px}
+.kicker{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#8a8579;font-weight:700}
+h1{font-size:46px;line-height:1.05;margin:12px 0 10px;letter-spacing:-.02em} h1 span{color:var(--acc)}
+.lead{font-size:19px;color:#45423b;margin:0 0 20px;max-width:720px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:10px;font-size:15px;font-weight:600;text-decoration:none;border:1.5px solid var(--acc);cursor:pointer;font-family:inherit;background:transparent;color:var(--acc)}
+.btn.main{background:var(--acc);color:#fff}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0 8px}
+.nums div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.nums b{display:block;font-size:30px;color:var(--acc);line-height:1.1}
+h2{font-size:30px;line-height:1.1;margin:52px 0 8px;letter-spacing:-.01em}
+.h2s{color:var(--muted);margin:0 0 16px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:16px}
+th{text-align:left;font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--acc);background:#eef1ff;padding:10px 12px}
+td{padding:11px 12px;border-top:1px solid #eeebe3;vertical-align:top} td:first-child{font-weight:700}
+tr.win td{background:#eef1ff} tr.lose td{background:#fbf1ec}
+.dash{color:#c2bdb1}
+.note{border-left:3px solid var(--acc);padding-left:12px;color:var(--muted);font-size:15px;margin-top:12px}
+ol.steps{list-style:none;padding:0;margin:8px 0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:4px 0 10px 42px;font-size:17px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:2px;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
+.pr{background:var(--ink);border-radius:14px;padding:14px 16px 16px;margin-top:14px}
+.prh{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px;color:#8fa6ff;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.prh .btn{padding:9px 14px;font-size:14px;text-transform:none;letter-spacing:0}
+pre{margin:0;color:#f2f1ec;font-family:Menlo,"SF Mono",monospace;font-size:14px;line-height:1.55;white-space:pre-wrap;word-wrap:break-word}
+.foot{margin-top:50px;font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px}
+#ok{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:10px;opacity:0;transition:.2s;pointer-events:none} #ok.on{opacity:1}
+@media (max-width:760px){
+ h1{font-size:32px} .nums{grid-template-columns:1fr}
+ table,thead,tbody,tr,td{display:block} thead{display:none} table{border:0;background:transparent}
+ tr{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:8px;padding:10px 12px}
+ td{border:0;padding:3px 0} tr.win,tr.win td{background:#eef1ff} tr.lose,tr.lose td{background:#fbf1ec}
+ td[data-l]:not(:first-child)::before{content:attr(data-l) ": ";color:var(--muted);font-size:13px}
+}
+</style></head><body><div class="wrap">
+<div class="kicker">Подарок к видео · Андрей Зенин</div>
+<h1>GPT-6.3 Astra против Claude: <span>все таблицы и сравнения</span></h1>
+<p class="lead">Цена одной задачи, программирование, где Astra первая и где нет, постоянный режим — и как включить её за минуту.</p>
+<div class="btns"><a class="btn main" href="gpt-astra-vs-claude.pdf" download>Скачать PDF · 8 страниц</a><a class="btn" href="#price">Цена задачи</a><a class="btn" href="#code">Программирование</a><a class="btn" href="#where">Где первая</a><a class="btn" href="#persist">Постоянный режим</a><a class="btn" href="#start">Как включить</a></div>
+<div class="nums"><div><b>$1 / $2,45</b>цена одной задачи: Astra против Claude Opus</div><div><b>1-е место</b>в программировании с агентами, 67,3%</div><div><b>24 часа</b>на одну задачу в постоянном режиме</div></div>
+<section id="price"><h2>Одна задача — разная цена</h2><p class="h2s">Тест Artificial Analysis Intelligence Index v5.0.2, средний режим. Чем больше баллов — тем умнее модель.</p><table><thead><tr><th>Модель</th><th>Баллы</th><th>Цена одной задачи</th></tr></thead><tbody><tr class=""><td data-l="Модель">Claude Opus 5.5</td><td data-l="Баллы">48,3</td><td data-l="Цена одной задачи">$2,45</td></tr><tr class=""><td data-l="Модель">Gemini 4 Neon</td><td data-l="Баллы">54,9</td><td data-l="Цена одной задачи">$1,90</td></tr><tr class="win"><td data-l="Модель">GPT-6.3 Astra</td><td data-l="Баллы">57,2</td><td data-l="Цена одной задачи">$1,01</td></tr></tbody></table><p class="note">Astra в этом тесте умнее обеих — и в 2,5 раза дешевле Claude Opus.</p></section><section id="code"><h2>Программирование с агентами</h2><p class="h2s">Terminal-Bench 4.1 — тест, где модель сама пишет и запускает код. Результат почти одинаковый, цена — нет.</p><table><thead><tr><th>Модель</th><th>Результат</th><th>Цена одной задачи</th></tr></thead><tbody><tr class=""><td data-l="Модель">Claude Fable 5.2</td><td data-l="Результат">≈ 66%</td><td data-l="Цена одной задачи">≈ $50</td></tr><tr class=""><td data-l="Модель">Claude Opus 5.5</td><td data-l="Результат">≈ 66%</td><td data-l="Цена одной задачи">≈ $14</td></tr><tr class="win"><td data-l="Модель">GPT-6.3 Astra</td><td data-l="Результат">≈ 65,5%</td><td data-l="Цена одной задачи">≈ $2</td></tr><tr class=""><td data-l="Модель">GPT-6.3 Astra, максимум</td><td data-l="Результат">67,3%</td><td data-l="Цена одной задачи">≈ $4,5</td></tr></tbody></table><p class="note">Значения сняты с графика OpenAI, поэтому примерные.</p></section><section id="where"><h2>Где Astra первая — и где нет</h2><p class="h2s">Astra не побеждает всех и во всём. Вот где она выше, а где Claude пока сильнее.</p><table><thead><tr><th>Тест</th><th>Что проверяет</th><th>GPT-6.3 Astra</th><th>Соперник</th></tr></thead><tbody><tr class=""><td data-l="Тест">Terminal-Bench 4.1</td><td data-l="Что проверяет">Программирование с агентами</td><td data-l="GPT-6.3 Astra">67,3% — 1-е место</td><td data-l="Соперник"><span class="dash">—</span></td></tr><tr class=""><td data-l="Тест">Vals Index</td><td data-l="Что проверяет">Офисная работа: аналитика, документы</td><td data-l="GPT-6.3 Astra">71,7%</td><td data-l="Соперник">Claude Opus 5.5 — 68,6%</td></tr><tr class=""><td data-l="Тест">Harvey</td><td data-l="Что проверяет">Юридические задачи</td><td data-l="GPT-6.3 Astra">17,5%</td><td data-l="Соперник">Claude Opus 5.5 — 4,2%</td></tr><tr class=""><td data-l="Тест">Vals Code Migration</td><td data-l="Что проверяет">Перенос кода</td><td data-l="GPT-6.3 Astra">89,6%</td><td data-l="Соперник"><span class="dash">—</span></td></tr><tr class="lose"><td data-l="Тест">Artificial Analysis, общий</td><td data-l="Что проверяет">Общие способности</td><td data-l="GPT-6.3 Astra">64</td><td data-l="Соперник">Claude Fable 5.2 — 64,8</td></tr></tbody></table><p class="note">Единственная строка, где Astra не первая, — общий рейтинг: Claude Fable 5.2 чуть выше.</p></section><section id="persist"><h2>Постоянный режим: до суток на задачу</h2><p class="h2s">Обычно модель тратит на запрос минуты. В постоянном режиме — часы, иногда больше суток: пробует, проверяет и улучшает каждую попытку.</p><table><thead><tr><th>Тест</th><th>Максимальный режим</th><th>Постоянный режим, до 24 часов</th></tr></thead><tbody><tr class=""><td data-l="Тест">Открытые математические задачи (никем не решённые на момент постановки)</td><td data-l="Максимальный режим">67,3%</td><td data-l="Постоянный режим, до 24 часов">78,5%</td></tr><tr class=""><td data-l="Тест">KernelGen 1P — код для ИИ-железа</td><td data-l="Максимальный режим">60,8%</td><td data-l="Постоянный режим, до 24 часов">76,5%</td></tr></tbody></table><p class="note">Данные OpenAI. Поставили задачу вечером — утром забрали результат.</p></section>
+<section><h2>GPT-6.3 Astra коротко</h2><p class="h2s">Всё главное из видео одной таблицей.</p>
+<table><thead><tr><th>Что</th><th>Цифра</th></tr></thead><tbody><tr><td data-l="Что">Цена одной задачи</td><td data-l="Цифра">$1 против $2,45 у Claude Opus</td></tr><tr><td data-l="Что">Программирование с агентами</td><td data-l="Цифра">1-е место в мире, 67,3%</td></tr><tr><td data-l="Что">Лимиты в подписках ChatGPT (Plus, Pro, Business)</td><td data-l="Цифра">×3 по сравнению с GPT-6.2 Astra</td></tr><tr><td data-l="Что">Звук</td><td data-l="Цифра">Слышит сам, без перевода в текст: слова, музыку, шумы</td></tr><tr><td data-l="Что">Пространство</td><td data-l="Цифра">Понимает, где что находится и как движется — физика с одного запроса</td></tr><tr><td data-l="Что">Постоянный режим</td><td data-l="Цифра">До 24 часов на одну задачу</td></tr></tbody></table></section>
+<section id="start"><h2>Как включить за минуту</h2><ol class="steps"><li>Откройте Codex — программу OpenAI для работы с агентами.</li><li>Нажмите на название модели.</li><li>Выберите GPT-6.3 Astra. Всё.</li></ol>
+<h2 style="font-size:24px;margin-top:30px">Приём из видео</h2>
+<div class="pr"><div class="prh"><span>Промпт</span><button class="btn main copy" type="button" data-for="p1">Скопировать промпт</button></div><pre id="p1">Сделай одностраничный сайт для [что продаём или о ком сайт].
+Материалы возьми отсюда: [ссылка на сайт или текст о себе].
+Сам подбери картинки и оформление. Сделай красиво и современно: крупные заголовки, плавные анимации при прокрутке, удобно с телефона.
+Я покажу это 500 000 человек.</pre></div>
+<p class="note">Приём из ролика: когда модель знает, что результат увидят сотни тысяч людей, она старается заметно сильнее. Последнюю строку можно дописать к любому запросу.</p></section>
+<div class="foot">Цифры — по ролику, декабрь 2026. Источники: Artificial Analysis, OpenAI, Vals AI, Harvey.<br>Чем ответят Anthropic и Google — разберу первым в канале <a href="https://t.me/andeyzenin">t.me/andeyzenin</a>. Андрей Зенин · <a href="gpt-astra-vs-claude.pdf" download>скачать всё в PDF</a></div>
+</div><div id="ok">Скопировано</div>
+<script>
+const ok=document.getElementById('ok');
+document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const t=document.getElementById(b.dataset.for).textContent;
+ try{await navigator.clipboard.writeText(t)}catch(x){const a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}
+ ok.classList.add('on');setTimeout(()=>ok.classList.remove('on'),1800)});
+</script></body></html>

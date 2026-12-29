@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta name="robots" content="noindex, nofollow"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; font-src 'self'; style-src 'unsafe-inline'; script-src 'none'; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Как упаковать сложный дорогой продукт · Андрей Зенин</title>
+<meta name="description" content="Разбор: как из идеи без выручки собрать упаковку, которая продаёт инвестору с чеком от $100K. Восемь шагов: длинный нарратив, рыночный контекст через AI, фраза-конструктор, micro-deck, сценарии аутрича.">
+<meta property="og:title" content="Как упаковать сложный дорогой продукт">
+<meta property="og:description" content="Из 150 тезисов в 13. Из 13 — в одну фразу-конструктор. Воронка инвестора с чеком от $100K, собранная за 20 минут моего времени.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="/az-materials/materials/pitch100k/chek-list/">
+<meta property="og:image" content="/az-materials/materials/pitch100k/assets/og-chek-list.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+
+
+
+
+<style>
+  :root {
+    --ink: #0A0A0A;
+    --ink-soft: #1A1A1A;
+    --paper: #FAFAF7;
+    --paper-2: #F2F0EA;
+    --rule: #D9D7D0;
+    --mute: #6E6E6E;
+    --accent: #1A2B5F;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--paper);
+    color: var(--ink-soft);
+    font-family: "IBM Plex Sans", system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.55;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    text-wrap: pretty;
+  }
+
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+  @media (min-width: 768px) { .container { padding: 0 48px; } }
+  @media (min-width: 1100px) { .container { padding: 0 80px; } }
+
+  .mono {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--mute);
+  }
+  .mono.ink { color: var(--ink); }
+  .mono.accent { color: var(--accent); }
+
+  .topbar {
+    border-bottom: 1px solid var(--rule);
+    padding: 18px 0;
+  }
+  .topbar .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .topbar a { color: var(--ink); text-decoration: none; border-bottom: 1px solid transparent; }
+  .topbar a:hover { border-bottom-color: var(--accent); color: var(--accent); }
+
+  .hero {
+    padding: 72px 0 96px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .hero .meta-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 56px;
+  }
+  .hero h1 {
+    font-family: "Archivo Black", sans-serif;
+    font-size: clamp(48px, 7.5vw, 120px);
+    line-height: 0.94;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    text-wrap: balance;
+    margin-bottom: 32px;
+  }
+  .hero .sub {
+    font-size: clamp(20px, 2.2vw, 28px);
+    line-height: 1.4;
+    font-weight: 500;
+    max-width: 820px;
+    color: var(--ink);
+    margin-bottom: 48px;
+  }
+  .cta {
+    display: inline-block;
+    background: var(--ink);
+    color: var(--paper);
+    text-decoration: none;
+    padding: 20px 36px;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: background 120ms ease;
+    border: none;
+  }
+  .cta:hover { background: var(--accent); }
+  .cta.outline { background: transparent; color: var(--ink); border: 1px solid var(--ink); }
+  .cta.outline:hover { background: var(--ink); color: var(--paper); }
+  .cta-row { display: flex; gap: 16px; flex-wrap: wrap; }
+
+  /* VIDEO */
+  .video-wrap {
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    padding: 64px 0;
+    background: var(--paper-2);
+  }
+  .video-frame {
+    position: relative;
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    aspect-ratio: 16/9;
+    background: var(--ink);
+    border: 1px solid var(--rule);
+  }
+  .video-frame iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .video-meta {
+    max-width: 960px;
+    margin: 24px auto 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  section.body-section {
+    padding: 96px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  @media (min-width: 1100px) { section.body-section { padding: 128px 0; } }
+
+  .section-header {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-bottom: 64px;
+  }
+  @media (min-width: 900px) {
+    .section-header {
+      grid-template-columns: minmax(180px, 220px) 1fr;
+      gap: 48px;
+    }
+  }
+  .section-index {
+    font-family: "Archivo Black", sans-serif;
+    font-size: clamp(120px, 18vw, 200px);
+    line-height: 0.85;
+    color: var(--accent);
+    letter-spacing: -0.04em;
+  }
+  .section-meta { padding-top: 8px; }
+  .section-meta .label { display: block; margin-bottom: 16px; }
+  .section-header h2 {
+    font-family: "Archivo", sans-serif;
+    font-weight: 800;
+    font-size: clamp(32px, 4.4vw, 60px);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+  .section-header .sub {
+    margin-top: 20px;
+    font-size: 18px;
+    line-height: 1.55;
+    color: var(--mute);
+  }
+
+  /* PROSE */
+  .prose { max-width: 760px; }
+  .prose p { margin-bottom: 24px; font-size: 18px; line-height: 1.65; }
+  .prose p:last-child { margin-bottom: 0; }
+  .prose strong { color: var(--ink); font-weight: 700; }
+  .prose em { font-style: italic; color: var(--ink); }
+  .prose a { color: var(--ink); border-bottom: 1px solid var(--accent); text-decoration: none; }
+  .prose a:hover { color: var(--accent); }
+  .prose ul { margin: 0 0 24px 0; padding: 0; list-style: none; }
+  .prose ul li {
+    padding: 12px 0 12px 32px;
+    position: relative;
+    font-size: 18px;
+    line-height: 1.55;
+  }
+  .prose ul li::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 600;
+  }
+
+  /* FRAMES STRIP */
+  .frames {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin: 8px 0 32px;
+    max-width: 880px;
+  }
+  @media (min-width: 640px) { .frames.cols-2 { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 768px) { .frames.cols-3 { grid-template-columns: repeat(3, 1fr); } }
+  .frame {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    border: 1px solid var(--rule);
+    background: var(--paper-2);
+    transition: border-color 120ms ease;
+  }
+  .frame:hover { border-color: var(--accent); }
+  .frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-bottom: 1px solid var(--rule);
+  }
+  .frame .cap {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 14px;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--mute);
+  }
+  .frame .cap .ts { color: var(--accent); }
+  .frame:hover .cap { color: var(--ink); }
+
+  /* PULL QUOTE */
+  .pullquote {
+    margin: 32px 0;
+    padding: 8px 0 8px 28px;
+    border-left: 3px solid var(--accent);
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 1.45;
+    color: var(--ink);
+    max-width: 760px;
+  }
+
+  /* THREE LAYERS BLOCK */
+  .layers {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+    border-top: 2px solid var(--ink);
+    margin-top: 32px;
+  }
+  .layer {
+    padding: 32px 0;
+    border-bottom: 1px solid var(--rule);
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  @media (min-width: 900px) {
+    .layer {
+      grid-template-columns: 220px 1fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+  }
+  .layer-label {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    padding-top: 6px;
+  }
+  .layer-line {
+    font-family: "Archivo", sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 1.25;
+    color: var(--ink);
+  }
+  .layer-when {
+    font-size: 16px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+  }
+
+  /* SCENARIO GRID (3 cells) */
+  .scenarios {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+    border-top: 2px solid var(--ink);
+    margin-top: 32px;
+  }
+  @media (min-width: 768px) { .scenarios { grid-template-columns: repeat(3, 1fr); } }
+  .scenario {
+    padding: 32px 24px;
+    border-bottom: 2px solid var(--ink);
+  }
+  @media (min-width: 768px) {
+    .scenario { border-right: 1px solid var(--rule); }
+    .scenario:last-child { border-right: none; }
+  }
+  .scenario .lab {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    margin-bottom: 16px;
+    display: block;
+  }
+  .scenario h3 {
+    font-family: "Archivo", sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 16px;
+  }
+  .scenario p { font-size: 16px; line-height: 1.55; color: var(--ink-soft); }
+
+  /* CHECKLIST */
+  .checklist { border-top: 2px solid var(--ink); margin-top: 32px; }
+  .check-item {
+    display: grid;
+    grid-template-columns: 80px 1fr;
+    gap: 24px;
+    padding: 28px 0;
+    border-bottom: 1px solid var(--rule);
+    align-items: baseline;
+  }
+  .check-num {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+    padding-top: 6px;
+  }
+  .check-body h3 {
+    font-family: "Archivo", sans-serif;
+    font-weight: 700;
+    font-size: clamp(20px, 2.2vw, 26px);
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 10px;
+    text-wrap: balance;
+  }
+  .check-body p { font-size: 17px; line-height: 1.55; color: var(--ink-soft); max-width: 760px; }
+
+  /* TG ANCHOR */
+  .tg-anchor {
+    margin-top: 56px;
+    padding: 28px 32px;
+    background: var(--paper-2);
+    border-left: 4px solid var(--accent);
+    max-width: 820px;
+  }
+  .tg-anchor p { font-size: 17px; line-height: 1.6; color: var(--ink); }
+  .tg-anchor a { color: var(--ink); border-bottom: 1px solid var(--accent); text-decoration: none; }
+  .tg-anchor a:hover { color: var(--accent); }
+
+  /* CLOSING */
+  .closing {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 96px 0;
+  }
+  .closing h2 {
+    font-family: "Archivo Black", sans-serif;
+    font-size: clamp(40px, 5vw, 72px);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin-bottom: 32px;
+    text-wrap: balance;
+  }
+  .closing p {
+    font-size: 19px;
+    line-height: 1.6;
+    max-width: 760px;
+    margin-bottom: 24px;
+    color: rgba(250,250,247,0.85);
+  }
+  .closing p strong { color: var(--paper); font-weight: 600; }
+  .closing .cta {
+    background: var(--paper);
+    color: var(--ink);
+    margin-top: 16px;
+  }
+  .closing .cta:hover { background: var(--accent); color: var(--paper); }
+  .closing .cta.outline { background: transparent; color: var(--paper); border: 1px solid rgba(250,250,247,0.4); }
+  .closing .cta.outline:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+  .closing .mono { color: rgba(250,250,247,0.6); }
+
+  footer {
+    padding: 40px 0;
+    border-top: 1px solid var(--rule);
+  }
+  footer .row {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  footer a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--ink); }
+  footer a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+</style>
+</head>
+<body>
+
+
+<div class="topbar">
+  <div class="container">
+    <div class="row">
+      <span class="mono ink">Андрей&nbsp;Зенин — Материалы</span>
+      <span class="mono">Pitch 100K · Воронка инвестора</span>
+    </div>
+  </div>
+</div>
+
+
+<header class="hero">
+  <div class="container">
+    <div class="meta-row">
+      <span class="mono accent">Разбор · Pitch 100K</span>
+      <span class="mono">Время чтения ~10 мин · Видео 26 мин</span>
+    </div>
+
+    <h1>Как упаковать<br>сложный<br>дорогой&nbsp;продукт.</h1>
+
+    <p class="sub">Идея без&nbsp;выручки → упаковка, которая продаёт инвестору с&nbsp;чеком от&nbsp;$100&nbsp;000. Восемь шагов: что я&nbsp;делаю руками, что делает за&nbsp;меня&nbsp;AI.</p>
+
+    <div class="cta-row">
+      <a href="https://t.me/andreybiz?text=%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%D0%B4%20%24100K" class="cta">Написать в&nbsp;личку</a>
+      <a href="https://t.me/zenin_andrey_bot?start=1xbohnyv" class="cta outline">Открыть бота</a>
+    </div>
+  </div>
+</header>
+
+
+<section class="video-wrap">
+  <div class="container">
+    <div class="video-frame">
+      <a href="https://youtu.be/5QqzU9VWdwI" style="position:absolute;inset:0;display:grid;place-items:center;background:#171717;color:white">Смотреть видео на YouTube ↗</a>
+    </div>
+    <div class="video-meta">
+      <span class="mono">YouTube · 26 минут · Андрей Зенин</span>
+      <span class="mono">Ниже — пошаговый разбор в&nbsp;тексте</span>
+    </div>
+  </div>
+</section>
+
+
+<section class="body-section" id="zadacha">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-index">00</div>
+      <div class="section-meta">
+        <span class="mono ink label">Задача</span>
+        <h2>Продать сложное и&nbsp;дорогое — холодным.</h2>
+      </div>
+    </div>
+
+    <div class="prose">
+      <p>У&nbsp;меня нет продукта. Нет выручки. Есть идея финтеха в&nbsp;Бразилии и&nbsp;задача — привлечь инвесторов с&nbsp;чеком от&nbsp;$100&nbsp;000. На&nbsp;старте у&nbsp;меня была одна штатная питч-презентация — сделанная по&nbsp;всем канонам, но&nbsp;понятная только тем, кто уже разбирается в&nbsp;рынке Бразилии и&nbsp;финтехе.</p>
+
+      <p>Это <strong>очень узкая воронка</strong>. Чтобы продать что-то очень дорогое, нужно уметь объяснить за&nbsp;минуту, почему это столько стоит. А&nbsp;чтобы объяснить за&nbsp;минуту — нужно сначала проработать всё в&nbsp;длинном формате.</p>
+
+      <p>Дальше — пошагово, как я&nbsp;это делаю.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="body-section" id="narrative">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-index">01</div>
+      <div class="section-meta">
+        <span class="mono ink label">Шаг 1 · Длинный формат</span>
+        <h2>Инвестиционный нарратив на&nbsp;150 слайдов.</h2>
+      </div>
+    </div>
+
+    <div class="frames cols-2">
+      <a class="frame" href="https://youtu.be/5QqzU9VWdwI?t=200" target="_blank" rel="noopener">
+        <img src="../assets/frames/01-narrative-a.jpg" alt="Структура инвестиционного нарратива на 147 слайдов" loading="lazy">
+        <div class="cap"><span>Структура нарратива · 147 слайдов</span><span class="ts">03:20</span></div>
+      </a>
+      <a class="frame" href="https://youtu.be/5QqzU9VWdwI?t=270" target="_blank" rel="noopener">
+        <img src="../assets/frames/01-narrative-b.jpg" alt="Переупаковка идеи в Запуск цифрового банка" loading="lazy">
+        <div class="cap"><span>Переупаковка идеи</span><span class="ts">04:30</span></div>
+      </a>
+    </div>
+
+    <div class="prose">
+      <p>Сначала я&nbsp;собираю длинный документ — примерно <strong>150 слайдов</strong>. Это не&nbsp;для отправки. Это для меня: место, где я&nbsp;продумываю и&nbsp;закрываю заранее все возражения, которые услышу на&nbsp;первом звонке.</p>
+
+      <p>Структура — блоками: в&nbsp;чём возможность; почему именно сейчас; кому это нужно; какой сегмент; сколько на&nbsp;нём зарабатывают; есть&nbsp;ли уже похожий пример; что получает покупатель; почему сами банки этого не&nbsp;делают; сколько способов заработать, если основной не&nbsp;сработает.</p>
+
+      <div class="pullquote">«Я&nbsp;превращаю не&nbsp;сервис в&nbsp;сервис. Я&nbsp;продаю совсем другую идею — что это возможность собрать очень дорогую базу, которую банк сам собрать не&nbsp;может.»</div>
+
+      <p>В&nbsp;этом длинном документе и&nbsp;набирается тот словарь, цифры и&nbsp;логика, из&nbsp;которых дальше я&nbsp;буду нарезать всё короткое. Без&nbsp;этого этапа короткий формат собирается из&nbsp;воздуха и&nbsp;звучит как&nbsp;воздух.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="body-section" id="market">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-index">02</div>
+      <div class="section-meta">
+        <span class="mono ink label">Шаг 2 · Войти в&nbsp;чужой рынок</span>
+        <h2>Рыночный контекст за&nbsp;40&nbsp;минут.</h2>
+      </div>
+    </div>
+
+    <div class="frames cols-2">
+      <a class="frame" href="https://youtu.be/5QqzU9VWdwI?t=420" target="_blank" rel="noopener">
+        <img src="../assets/frames/02-context-a.jpg" alt="Два слоя исследования: бизнес и клиенты" loading="lazy">
+        <div class="cap"><span>Два слоя исследования</span><span class="ts">07:00</span></div>
+      </a>
+      <a class="frame" href="https://youtu.be/5QqzU9VWdwI?t=510" target="_blank" rel="noopener">
+        <img src="../assets/frames/02-context-b.jpg" alt="AI-верификатор перепроверяет данные" loading="lazy">
+        <div class="cap"><span>AI-верификатор</span><span class="ts">08:30</span></div>
+      </a>
+    </div>
+
+    <div class="prose">
+      <p>Я&nbsp;не&nbsp;эксперт в&nbsp;бразильском финтехе. Я&nbsp;не&nbsp;знал, что 178&nbsp;млн человек пользуются Pix, как устроена экономика чаевых и&nbsp;как живут конкуренты. У&nbsp;меня для этого есть отдельная программа — рыночный контекст.</p>
+
+      <p>Она работает по&nbsp;двум слоям: <strong>слой бизнеса</strong> (законы, риски, конкуренты, цифры) и&nbsp;<strong>слой клиентов</strong> (как живёт человек в&nbsp;этой стране, что он&nbsp;делает каждый день, чего ему не&nbsp;хватает). Сама догадывается, что искать, исходя из&nbsp;цели. Сама ходит по&nbsp;новостям, законам, статистике, соцсетям. Собирает большой черновик.</p>
+
+      <p>Дальше включается второй контур — <strong>AI-верификатор</strong>. Это другая нейросеть, которая не&nbsp;видела процесса сбора. Она перепроверяет каждый факт независимо, ранжирует по&nbsp;важности и&nbsp;надёжности, и&nbsp;только после этого черновик переписывается в&nbsp;человекочитаемый гайд.</p>
+
+      <div class="pullquote">«Мне как будто проводит персональную экскурсию суперэксперт. От&nbsp;10 до&nbsp;40 минут — и&nbsp;у&nbsp;меня есть проверенный срез рынка, в&nbsp;котором я&nbsp;до&nbsp;этого не&nbsp;разбирался.»</div>
+    </div>
+  </div>
+</section>
+
+
+<section class="body-section" id="theses">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-index">03</div>
+      <div class="section-meta">
+        <span class="mono ink label">Шаг 3 · Сжатие</span>
+        <h2>Из&nbsp;150 тезисов — в&nbsp;13.</h2>
+      </div>
+    </div>
+
+    <div class="frames cols-1" style="max-width:560px;">
+      <a class="frame" href="https://youtu.be/5QqzU9VWdwI?t=575" target="_blank" rel="noopener">
+        <img src="../assets/frames/03-theses.jpg" alt="13 ключевых тезисов" loading="lazy">
+        <div class="cap"><span>13 ключевых тезисов</span><span class="ts">09:35</span></div>
+      </a>
+    </div>
+
+    <div class="prose">
+      <p>Когда длинный нарратив готов — задача обратная. Сжать. Из&nbsp;150 тезисов оставить максимум 10%, которые я&nbsp;могу включить в&nbsp;2–3 минуты разговора с&nbsp;инвестором.</p>
+
+      <p>Критерий отбора жёсткий: <strong>уникальность с&nbsp;точки зрения «продать как бизнес-идею»</strong>. Тезис либо открывает возможность, которой не&nbsp;видно по&nbsp;умолчанию, либо закрывает большое возражение, либо называет цифру, которую человек запомнит. Всё остальное уходит в&nbsp;запас.</p>
+
+      <p>Из&nbsp;13 тезисов часть остаётся для общего бизнес-разговора, последние несколько — только для тех, кто реально про инвестиции. Это уже разные плотности и&nbsp;разные адресаты.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="body-section" id="phrase">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-index">04</div>
+      <div class="section-meta">
+        <span class="mono ink label">Шаг 4 · Один заголовок, три слоя</span>
+        <h2>Фраза-конструктор.</h2>
+      </div>
+    </div>
+
+    <div class="frames cols-2">
+      <a class="frame" href="https://youtu.be/5QqzU9VWdwI?t=615" target="_blank" rel="noopener">
+        <img src="../assets/frames/04-phrase-a.jpg" alt="Центральная фраза-конструктор" loading="lazy">
+        <div class="cap"><span>Центральная фраза</span><span class="ts">10:15</span></div>
+      </a>
+      <a class="frame" href="https://youtu.be/5QqzU9VWdwI?t=780" target="_blank" rel="noopener">
+        <img src="../assets/frames/04-phrase-b.jpg" alt="Три слоя позиционирования" loading="lazy">
+        <div class="cap"><span>Три слоя позиционирования</span><span class="ts">13:00</span></div>
+      </a>
+    </div>
+
+    <div class="prose">
+      <p>13 тезисов — это всё ещё много. Поверх них нужна <strong>одна вступительная фраза</strong>, которая продаёт всё за&nbsp;15 секунд. Под мой проект она звучит так:</p>
+
+      <div class="pullquote">«Строим приложение, которое нужно 13&nbsp;млн бразильцев. За&nbsp;каждого такого банк готов платить $100. Возможность заработать на&nbsp;этом — X100.»</div>
+
+      <p>Это не&nbsp;просто слоган. Это <strong>фраза-конструктор</strong>: три предложения, каждое работает на&nbsp;свою аудиторию. От&nbsp;ситуации, где я&nbsp;её произношу, зависит, до&nbsp;какого слоя я&nbsp;дохожу.</p>
+    </div>
+
+    <div class="layers">
+      <div class="layer">
+        <div class="layer-label">Слой 01 · СМИ / широкая</div>
+        <div class="layer-line">«Строим приложение, которое нужно 13&nbsp;млн бразильцев.»</div>
+        <div class="layer-when">Forbes, подкасты, общественные мероприятия. Польза для людей. Без&nbsp;денег и&nbsp;иксов — иначе звучит как скам.</div>
+      </div>
+      <div class="layer">
+        <div class="layer-label">Слой 02 · Бизнес-клуб</div>
+        <div class="layer-line">«За каждого такого банк готов платить $100.»</div>
+        <div class="layer-when">Бизнес-чаты, нетворкинг, партнёры. Деньги уже на&nbsp;столе, но&nbsp;ещё не&nbsp;инвестиционная плоскость.</div>
+      </div>
+      <div class="layer">
+        <div class="layer-label">Слой 03 · Инвесторы</div>
+        <div class="layer-line">«Возможность заработать — X100.»</div>
+        <div class="layer-when">Только когда человек уже зашёл в&nbsp;инвестиционный разговор. Раньше — нельзя, считается чрезмерным обещанием.</div>
+      </div>
+    </div>
+
+    <p class="prose" style="margin-top:32px;">Одна фраза, три уровня плотности. Я&nbsp;не&nbsp;готовлю под каждую аудиторию отдельный спич — я&nbsp;просто решаю, до&nbsp;какого слоя дошёл разговор.</p>
+  </div>
+</section>
+
+
+<section class="body-section" id="zamysel">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-index">05</div>
+      <div class="section-meta">
+        <span class="mono ink label">Шаг 5 · Прежде&nbsp;чем&nbsp;делать</span>
+        <h2>Инструмент «Замысел».</h2>
+      </div>
+    </div>
+
+    <div class="frames cols-1" style="max-width:560px;">
+      <a class="frame" href="https://youtu.be/5QqzU9VWdwI?t=940" target="_blank" rel="noopener">
+        <img src="../assets/frames/05-zamysel.jpg" alt="Инструмент Замысел собирает ТЗ для генератора" loading="lazy">
+        <div class="cap"><span>Замысел собирает ТЗ</span><span class="ts">15:40</span></div>
+      </a>
+    </div>
+
+    <div class="prose">
+      <p>Перед тем, как генерировать что-либо, я&nbsp;запускаю отдельный модуль — «Замысел». Он не&nbsp;делает работу. Он разбирается, что именно нужно сделать.</p>
+
+      <p>Я&nbsp;надиктовываю задачу — например, «нужна короткая презентация для инвесторов». Замысел сам собирает: что обязательно должно быть включено; что — желательно как штрих; чего касаться нельзя; кто адресат; какие ограничения формата; что отдаётся на&nbsp;усмотрение генератора.</p>
+
+      <p>На&nbsp;выход — структурированный файл-промпт для следующего инструмента. Это <strong>дешёвая страховка</strong>: пять минут на&nbsp;замысле экономят час на&nbsp;переделках презентации, в&nbsp;которой не&nbsp;тот тон, не&nbsp;тот адресат, не&nbsp;те тезисы.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="body-section" id="microdeck">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-index">06</div>
+      <div class="section-meta">
+        <span class="mono ink label">Шаг 6 · Сборка</span>
+        <h2>Micro-deck: AI собирает презентацию.</h2>
+      </div>
+    </div>
+
+    <div class="frames cols-3">
+      <a class="frame" href="https://youtu.be/5QqzU9VWdwI?t=1050" target="_blank" rel="noopener">
+        <img src="../assets/frames/06-deck-a.jpg" alt="Структура презентации, фазы продаж" loading="lazy">
+        <div class="cap"><span>Структура · фазы</span><span class="ts">17:30</span></div>
+      </a>
+      <a class="frame" href="https://youtu.be/5QqzU9VWdwI?t=1140" target="_blank" rel="noopener">
+        <img src="../assets/frames/06-deck-b.jpg" alt="Таблица покрытия тезисов и карта интенсивности" loading="lazy">
+        <div class="cap"><span>Покрытие тезисов</span><span class="ts">19:00</span></div>
+      </a>
+      <a class="frame" href="https://youtu.be/5QqzU9VWdwI?t=1290" target="_blank" rel="noopener">
+        <img src="../assets/frames/06-deck-c.jpg" alt="Готовые презентации в формате 9×16" loading="lazy">
+        <div class="cap"><span>Готовые слайды 9×16</span><span class="ts">21:30</span></div>
+      </a>
+    </div>
+
+    <div class="prose">
+      <p>Micro-deck — программа, которую я&nbsp;писал 12 итераций. Внутри неё прошита методология: как управлять вниманием, как распределять плотность, как писать копирайтинг по&nbsp;Ильяхову, как собирать визуал, как проверять результат.</p>
+
+      <p>Что она делает по&nbsp;шагам:</p>
+
+      <ul>
+        <li><strong>Структура.</strong> Сама собирает каркас презентации из&nbsp;четырёх продаж-блоков. Показывает мне на&nbsp;согласование.</li>
+        <li><strong>Таблица покрытия тезисов.</strong> Раскладывает 13 тезисов по&nbsp;слайдам — какой слайд несёт какую идею, чтобы каждый читался за&nbsp;2&nbsp;секунды.</li>
+        <li><strong>Карта интенсивности.</strong> Чередует тяжёлые и&nbsp;лёгкие слайды, чтобы не&nbsp;перегружать.</li>
+        <li><strong>Тестовые стили.</strong> Делает 5–6 визуальных вариантов одной и&nbsp;той же презентации, чтобы я&nbsp;выбрал тот, который мне действительно нравится.</li>
+        <li><strong>Сборка и&nbsp;проверка.</strong> Пишет Python-скрипты сама, генерирует PDF, проверяет кириллицу, ошибки, поехавшие слайды. Если что-то не&nbsp;так — перегенерирует.</li>
+      </ul>
+
+      <p>На&nbsp;выходе — несколько готовых презентаций в&nbsp;формате <strong>9×16</strong>. Это важно: большинство инвесторов и&nbsp;партнёров будут смотреть в&nbsp;мессенджере, не&nbsp;на&nbsp;десктопе.</p>
+
+      <div class="pullquote">«Я&nbsp;трачу 20&nbsp;минут своего времени. Через 50&nbsp;минут у&nbsp;меня готовые презентации в&nbsp;разных стилях.»</div>
+    </div>
+  </div>
+</section>
+
+
+<section class="body-section" id="scenarios">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-index">07</div>
+      <div class="section-meta">
+        <span class="mono ink label">Шаг 7 · Применение</span>
+        <h2>Сценарии отправки.</h2>
+        <p class="sub">Презентация без&nbsp;сценария не&nbsp;откроется. Под каждый формат контакта — свой инструктаж.</p>
+      </div>
+    </div>
+
+    <div class="frames cols-3">
+      <a class="frame" href="https://youtu.be/5QqzU9VWdwI?t=1470" target="_blank" rel="noopener">
+        <img src="../assets/frames/07-scen-a.jpg" alt="Сценарий тёплого контакта по рекомендации" loading="lazy">
+        <div class="cap"><span>Тёплый по рекомендации</span><span class="ts">24:30</span></div>
+      </a>
+      <a class="frame" href="https://youtu.be/5QqzU9VWdwI?t=1490" target="_blank" rel="noopener">
+        <img src="../assets/frames/07-scen-b.jpg" alt="Сценарий письма в фонд" loading="lazy">
+        <div class="cap"><span>Письмо в&nbsp;фонд</span><span class="ts">24:50</span></div>
+      </a>
+      <a class="frame" href="https://youtu.be/5QqzU9VWdwI?t=1520" target="_blank" rel="noopener">
+        <img src="../assets/frames/07-scen-c.jpg" alt="Сценарий холодного аутрича" loading="lazy">
+        <div class="cap"><span>Холодный аутрич</span><span class="ts">25:20</span></div>
+      </a>
+    </div>
+
+    <div class="scenarios">
+      <div class="scenario">
+        <span class="lab">Сценарий 01</span>
+        <h3>Тёплый контакт по&nbsp;рекомендации</h3>
+        <p>Когда нам передали контакт инвестора с&nbsp;рекомендацией. Готовый шаблон сообщения в&nbsp;личку, как сослаться на&nbsp;рекомендателя, какую презу прикрепить, до&nbsp;какого шага доводить.</p>
+      </div>
+      <div class="scenario">
+        <span class="lab">Сценарий 02</span>
+        <h3>Профильный фонд</h3>
+        <p>Письмо в&nbsp;фонд с&nbsp;рекомендацией от&nbsp;общего знакомого. Другой тон, другая структура, другая преза. Готовое письмо + правила адаптации.</p>
+      </div>
+      <div class="scenario">
+        <span class="lab">Сценарий 03</span>
+        <h3>Холодный без&nbsp;рекомендателя</h3>
+        <p>Email, LinkedIn, Telegram. Что писать первым сообщением, как подавать презентацию, как реагировать на&nbsp;тишину. Логика взаимодействия по&nbsp;шагам.</p>
+      </div>
+    </div>
+
+    <p class="prose" style="margin-top:48px;">Это уже не&nbsp;«отправь и&nbsp;надейся». Это <strong>инструктаж для фаундера</strong>: какой канал, какая ожидаемая реакция, до&nbsp;какого шага доводим, чего не&nbsp;делаем на&nbsp;этом этапе. Дальше эти же сценарии может исполнять AI-рассыльщик и&nbsp;AI-переговорщик.</p>
+
+    <div class="tg-anchor">
+      <p>Все материалы из&nbsp;видео — изначальная преза, переупакованная, три коротких презы в&nbsp;разных визуальных стилях, тексты сообщений под три сценария — выложены в&nbsp;Telegram-канале:&nbsp;<a href="https://t.me/andeyzenin/336">t.me/andeyzenin/336</a></p>
+    </div>
+  </div>
+</section>
+
+
+<section class="body-section" id="checklist">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-index">08</div>
+      <div class="section-meta">
+        <span class="mono ink label">Чек-лист</span>
+        <h2>Как упаковать сложный продукт. Восемь&nbsp;пунктов.</h2>
+        <p class="sub">Если хочешь применить это сам — пройди по&nbsp;ним по&nbsp;порядку, не&nbsp;перепрыгивая.</p>
+      </div>
+    </div>
+
+    <div class="checklist">
+      <div class="check-item">
+        <div class="check-num">01</div>
+        <div class="check-body">
+          <h3>Сначала длинный нарратив, потом короткий.</h3>
+          <p>Не&nbsp;пытаться сразу написать одну фразу или 10-слайдовый питч. Сначала собрать 100–150 слайдов, в&nbsp;которых проработана возможность, рынок, сегмент, экономика, выход, аналог, возражения. Из&nbsp;них потом нарезается всё короткое.</p>
+        </div>
+      </div>
+
+      <div class="check-item">
+        <div class="check-num">02</div>
+        <div class="check-body">
+          <h3>Войти в&nbsp;чужой рынок через AI.</h3>
+          <p>Если упаковываешь продукт в&nbsp;нише, в&nbsp;которой ты&nbsp;не&nbsp;эксперт — собери рыночный контекст по&nbsp;двум слоям (бизнес и&nbsp;клиенты), и&nbsp;обязательно прогоняй через независимого AI-верификатора. Невыверенные цифры в&nbsp;питче дороже, чем потраченные 40 минут.</p>
+        </div>
+      </div>
+
+      <div class="check-item">
+        <div class="check-num">03</div>
+        <div class="check-body">
+          <h3>Сжать 150 тезисов в&nbsp;13.</h3>
+          <p>Критерий отбора — уникальность для бизнес-разговора. Открывает возможность, закрывает возражение, называет запоминающуюся цифру. Всё остальное — в&nbsp;запас.</p>
+        </div>
+      </div>
+
+      <div class="check-item">
+        <div class="check-num">04</div>
+        <div class="check-body">
+          <h3>Собрать одну фразу-конструктор из&nbsp;трёх слоёв.</h3>
+          <p>Слой&nbsp;1 — для широкой аудитории (польза). Слой&nbsp;2 — для бизнес-разговора (деньги). Слой&nbsp;3 — для инвесторов (иксы). Произносить только до&nbsp;того слоя, до&nbsp;которого дошёл разговор. Не&nbsp;валить инвесторскую риторику в&nbsp;общественный нетворкинг.</p>
+        </div>
+      </div>
+
+      <div class="check-item">
+        <div class="check-num">05</div>
+        <div class="check-body">
+          <h3>Сначала замысел, потом генерация.</h3>
+          <p>Перед сборкой презентации проговорить: что обязательно, что желательно, чего нельзя, кому адресуемся, что на&nbsp;усмотрение генератора. 5 минут замысла экономят час переделок.</p>
+        </div>
+      </div>
+
+      <div class="check-item">
+        <div class="check-num">06</div>
+        <div class="check-body">
+          <h3>Делать 5–6 тестовых стилей, оставлять 2–3.</h3>
+          <p>Не&nbsp;ловить «тот самый дизайн» с&nbsp;первой попытки. Сгенерировать варианты, оставить те, что нравятся. Чёрные / финансовые стили — релевантнее для банка, крафтовая бумага — для предпринимательской аудитории.</p>
+        </div>
+      </div>
+
+      <div class="check-item">
+        <div class="check-num">07</div>
+        <div class="check-body">
+          <h3>Формат 9×16, не&nbsp;16×9.</h3>
+          <p>Большинство получателей откроет презу в&nbsp;мессенджере с&nbsp;телефона. Вертикальный формат — приоритет. Каждый слайд должен читаться за&nbsp;2 секунды.</p>
+        </div>
+      </div>
+
+      <div class="check-item">
+        <div class="check-num">08</div>
+        <div class="check-body">
+          <h3>Под каждый сценарий — свой инструктаж.</h3>
+          <p>Тёплый контакт, фонд по&nbsp;рекомендации, холодный аутрич — три разных сценария с&nbsp;разными сообщениями, разными презами и&nbsp;разными ожидаемыми реакциями. Без&nbsp;инструктажа отправка превращается в&nbsp;«закинул и&nbsp;тишина».</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="closing">
+  <div class="container">
+    <span class="mono">Дальше</span>
+    <h2 style="margin-top:24px;">Если у&nbsp;тебя похожая задача — продать сложное и&nbsp;дорогое.</h2>
+    <p>Привлечение инвестиций, продажа бизнеса, дорогие B2B-услуги, партнёрские предложения. Любая ситуация, где нужно, чтобы человек за&nbsp;30 секунд решил читать дальше, а&nbsp;за&nbsp;2 минуты захотел встретиться. Без&nbsp;тебя рядом.</p>
+    <p>Напиши в&nbsp;личку <strong>@andreybiz</strong>. Задам пару вопросов, посмотрю на&nbsp;твой случай, скажу, чем могу быть полезен и&nbsp;на&nbsp;каком шаге.</p>
+    <div class="cta-row">
+      <a href="https://t.me/andreybiz?text=%D1%83%D0%BF%D0%B0%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%D0%B4%20%24100K" class="cta">Написать в&nbsp;личку</a>
+      <a href="https://t.me/zenin_andrey_bot?start=1xbohnyv" class="cta outline">Открыть бота</a>
+    </div>
+  </div>
+</section>
+
+
+<footer>
+  <div class="container">
+    <div class="row">
+      <span class="mono">Андрей Зенин · 2026</span>
+      <span class="mono">
+        <a href="https://t.me/andeyzenin">Telegram-канал</a>
+        &nbsp;·&nbsp;
+        <a href="https://t.me/andreybiz">Личка</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
